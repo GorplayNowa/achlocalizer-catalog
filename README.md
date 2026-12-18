@@ -22,6 +22,31 @@ https://gorplaynowa.github.io/achlocalizer-catalog/v1/index.json
 
 Каталог публикуется из релизной ветки `release` через GitHub Actions на GitHub Pages; ветка `community` используется для PR сообщества и не деплоится.
 
+## Сейчас в каталоге
+
+**14 переводов, 250 достижений (500 полей):**
+
+| App ID | Игра | Версия | Достижений | Источник |
+|---|---|---|---|---|
+| 925950 | Here Comes Niko! | 1.1.0 | 7 | точные строки из файлов игры (v1.1) |
+| 1206070 | Phonopolis | 1.0.0 | 20 | русские строки из Steam-схемы |
+| 4157130 | Dark Pals: The 1st Floor | 1.0.0 | 27 | русские строки из Steam-схемы |
+| 1299690 | Gori: Cuddly Carnage | 0.1.0 | 34 | предварительный перевод (tdot.space) |
+| 1450830 | At Dead Of Night | 0.1.0 | 13 | предварительный перевод (tdot.space) |
+| 1495860 | What The Dub?! | 0.1.0 | 30 | предварительный перевод (tdot.space) |
+| 1999740 | THE BUTTON | 0.1.0 | 10 | предварительный перевод (tdot.space) |
+| 2796550 | Rental | 0.1.0 | 9 | предварительный перевод (tdot.space) |
+| 4326150 | Dead Watch Demo | 0.1.0 | 7 | предварительный перевод (tdot.space) |
+| 485380 | Welcome to the Game | 0.1.0 | 11 | предварительный перевод (tdot.space) |
+| 521350 | Use Your Words | 0.1.0 | 22 | предварительный перевод (tdot.space) |
+| 1211630 | The Jackbox Party Pack 7 | 0.1.0 | 20 | предварительный перевод (tdot.space, термины TDoT) |
+| 1552350 | The Jackbox Party Pack 8 | 0.1.0 | 20 | предварительный перевод (tdot.space, термины TDoT) |
+| 1850960 | The Jackbox Party Pack 9 | 0.1.0 | 20 | предварительный перевод (tdot.space, термины TDoT) |
+
+Не добавлены: Indigo Park: Chapter 1 (нет достижений Steam), Billie Bust Up (игра ещё не вышла,
+схемы достижений нет), Sara is Missing (нет в Steam / нет App ID). Переводы версии 0.1.0 —
+предварительные и предназначены для последующей вычитки.
+
 ## Формат `translation.json`
 
 ```json
