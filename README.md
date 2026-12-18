@@ -20,7 +20,7 @@ tools/build_index.py                     генератор index.json (толь
 https://gorplaynowa.github.io/achlocalizer-catalog/v1/index.json
 ```
 
-Каталог публикуется из ветки `main` через GitHub Actions на GitHub Pages.
+Каталог публикуется из релизной ветки `release` через GitHub Actions на GitHub Pages; ветка `community` используется для PR сообщества и не деплоится.
 
 ## Формат `translation.json`
 
@@ -85,8 +85,17 @@ https://gorplaynowa.github.io/achlocalizer-catalog/v1/index.json
    python tools/build_index.py catalog/v1
    ```
 
-3. Откройте pull request. GitHub Actions повторит проверку, пересоберёт `index.json`
-   и после merge опубликует каталог на GitHub Pages.
+3. Откройте pull request в ветку **`community`**. GitHub Actions проверит `validate` и актуальность индекса.
+   После ревью мейнтейнер переносит одобренный перевод в **`release`** (PR с одобрением CODEOWNERS);
+   из `release` CI подписывает `index.json` и публикует каталог на GitHub Pages.
+
+## Обновление после патча игры
+- Переводы хранятся по стабильным ID; при выходе патча клиент собирает схему из новой локальной схемы,
+  существующие переводы применяются по ID, новые достижения остаются на языке оригинала.
+- Для обновления перевода увеличьте `version`/`updated_at`, при необходимости добавьте новые ID в
+  `entries` и откройте PR в `community`; старые переводы не удаляются.
+- Хранитель AchLocalizer при обновлении схемы не откатывает её к старой версии, а создаёт
+  `stale-report.json` и безопасный `proposed.bin`.
 
 ## Лицензии
 
