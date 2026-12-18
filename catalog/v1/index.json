@@ -1,7 +1,7 @@
 {
   "format": "achlocalizer-catalog",
   "format_version": 1,
-  "generated_at": "2026-12-18T17:09:09Z",
+  "generated_at": "2026-12-18T17:27:05Z",
   "base_url": "",
   "entries": [
     {
@@ -20,6 +20,25 @@
       ],
       "authors": [
         "TDoT"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "1211630",
+      "game": "The Jackbox Party Pack 7",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:27:05Z",
+      "path": "games/1211630/russian.json",
+      "sha256": "869b8dbb5fd22659af6e08a1021cfc14da07da36984bb435b2dfcf1375856c07",
+      "size": 5647,
+      "achievements": 20,
+      "fields": 40,
+      "schema_sha256": [
+        "93a0ab9e82b159431525837068788d92cba03c50f0a819adcccbced01997c19a"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
       ],
       "license": "CC-BY-NC-SA-4.0"
     },
@@ -74,6 +93,44 @@
       "fields": 60,
       "schema_sha256": [
         "cc0060538a139371376749639bbe72a338e48b3b87124d4b57148352a2c8d768"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "1552350",
+      "game": "The Jackbox Party Pack 8",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:27:05Z",
+      "path": "games/1552350/russian.json",
+      "sha256": "ef70ba2263e04e40ab4ab61134a945d88c3875988ef0331d47e562eac05df9b0",
+      "size": 5443,
+      "achievements": 20,
+      "fields": 40,
+      "schema_sha256": [
+        "b1273ab0d54ce85d3d36d0eeb57c953a80a35680731326ab8bcca3e5bebc83e1"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "1850960",
+      "game": "The Jackbox Party Pack 9",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:27:05Z",
+      "path": "games/1850960/russian.json",
+      "sha256": "3338164e3fe7587a85aa74870a6555e589e820113f1b8feb3ff0b30473d796fe",
+      "size": 5203,
+      "achievements": 20,
+      "fields": 40,
+      "schema_sha256": [
+        "d481a5ddb27b86dcd60c982a89a8f5c4198dc95313e6d4857e39ecec5d6cfd32"
       ],
       "authors": [
         "AchLocalizer contributors"
