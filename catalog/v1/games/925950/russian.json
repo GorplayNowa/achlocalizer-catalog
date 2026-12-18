@@ -1,0 +1,48 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "925950",
+  "game": "Here Comes Niko!",
+  "language": "russian",
+  "source_language": "english",
+  "version": "1.0.0",
+  "updated_at": "2026-12-18T12:00:00Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-4.0",
+  "schema_sha256": [
+    "598374d03d6f9a2bc925eed40e4d7ecd156b249e9132fc7ea2467d3b5a911c92"
+  ],
+  "entries": {
+    "FROG_FAN": {
+      "title": "Фанат лягушек",
+      "description": "Потолкайте лягушек 1000 раз."
+    },
+    "LOST_AT_SEA": {
+      "title": "Потерялся в море",
+      "description": "Попробуйте покинуть остров."
+    },
+    "HOPELESS_ROMANTIC": {
+      "title": "Безнадёжный романтик",
+      "description": "Найдите всех лягушек-красавцев."
+    },
+    "EMLOYEE_OF_THE_MONTH": {
+      "title": "Сотрудник месяца!",
+      "description": "Соберите все монеты."
+    },
+    "BOTTLED_UP": {
+      "title": "Послание в бутылке",
+      "description": "Найдите все послания в бутылках."
+    },
+    "VOLLEY_DREAMS": {
+      "title": "Волейбольная мечта",
+      "description": "Наберите 10 очков в каждой волейбольной игре."
+    },
+    "SNAIL_FASHION_SHOW": {
+      "title": "Улиточный показ мод",
+      "description": "Соберите все наряды для улиток."
+    }
+  },
+  "description": "Russian achievement localization for Here Comes Niko! (925950)."
+}

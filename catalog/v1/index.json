@@ -1,0 +1,27 @@
+{
+  "format": "achlocalizer-catalog",
+  "format_version": 1,
+  "generated_at": "2026-12-18T12:00:00Z",
+  "base_url": "",
+  "entries": [
+    {
+      "app_id": "925950",
+      "game": "Here Comes Niko!",
+      "language": "russian",
+      "version": "1.0.0",
+      "updated_at": "2026-12-18T12:00:00Z",
+      "path": "games/925950/russian.json",
+      "sha256": "c3308e4d1108734e0f5eea36ab53962adeda7cb4a0d7db52492179955efeeb38",
+      "size": 1654,
+      "achievements": 7,
+      "fields": 14,
+      "schema_sha256": [
+        "598374d03d6f9a2bc925eed40e4d7ecd156b249e9132fc7ea2467d3b5a911c92"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
