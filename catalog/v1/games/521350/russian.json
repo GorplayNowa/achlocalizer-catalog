@@ -1,0 +1,108 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "521350",
+  "game": "Use Your Words",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "84a9718585663019c9d2a6ba3e2008ab24445e250d42040b71ca00b531032203"
+  ],
+  "description": "Предварительный русский перевод достижений для «Своими Словами» (по материалам tdot.space).",
+  "entries": {
+    "UYW_PARTY_ON": {
+      "title": "Вечеринка началась!",
+      "description": "Завершите свой первый матч в режиме вечеринки!"
+    },
+    "UYW_PARTY_ALL_NIGHT": {
+      "title": "Вечеринка до утра!",
+      "description": "Завершите 10 матчей в режиме вечеринки!"
+    },
+    "UYW_PARTY_DONT_STOP": {
+      "title": "Вечеринка не заканчивается!",
+      "description": "Завершите 50 матчей в режиме вечеринки!"
+    },
+    "UYW_PARTY_1999": {
+      "title": "Зажги, как в 1999-м!",
+      "description": "Сыграйте в 1999 мини-игр!"
+    },
+    "UYW_FAMILY": {
+      "title": "Вся семья в сборе",
+      "description": "Завершите матч вечеринки с включённым «Семейным режимом»."
+    },
+    "UYW_BETTER_LUCK": {
+      "title": "Повезёт в следующий раз",
+      "description": "Завершите матч вечеринки с отрицательным счётом."
+    },
+    "UYW_SYNCHRONICITY": {
+      "title": "Синхронность",
+      "description": "Два игрока написали одинаковый ответ."
+    },
+    "UYW_SUPER_SYNCHRO": {
+      "title": "Суперсинхронность",
+      "description": "Три игрока написали одинаковый ответ."
+    },
+    "UYW_MEGA_SYNCHRO": {
+      "title": "Мегасинхронность",
+      "description": "Четыре игрока написали одинаковый ответ."
+    },
+    "UYW_ULTRA_SYNCHRO": {
+      "title": "Ультрасинхронность",
+      "description": "Пять игроков написали одинаковый ответ."
+    },
+    "UYW_PURPOSE_SYNCHRO": {
+      "title": "Теперь это уже нарочно...",
+      "description": "Шесть игроков написали одинаковый ответ."
+    },
+    "UYW_CODE_MONKEY": {
+      "title": "Кодовый хакер",
+      "description": "Введите секретный код в качестве ответа."
+    },
+    "UYW_EMOJI": {
+      "title": "Эмодзи-фу",
+      "description": "Используйте эмодзи в ответе."
+    },
+    "UYW_DOODY": {
+      "title": "Зов какашки",
+      "description": "Используйте пять эмодзи какашки в одном ответе."
+    },
+    "UYW_SWEEP": {
+      "title": "Чистая победа",
+      "description": "Получите пять голосов за один ответ в игре на шестерых."
+    },
+    "UYW_OFFENSE": {
+      "title": "Лучшая защита...",
+      "description": "Получите ленту «Свобода слова» 5 раз."
+    },
+    "UYW_GROSS": {
+      "title": "Грязнее всех",
+      "description": "Получите трофей «Грязная птица» 5 раз."
+    },
+    "UYW_WITS": {
+      "title": "Покажи свой ум",
+      "description": "Получите награду «Золотой шут» 5 раз."
+    },
+    "UYW_BRONZE_CLOWN": {
+      "title": "Бронзовый клоун",
+      "description": "Наберите 30 000 очков и более за одну сессию."
+    },
+    "UYW_SILVER_CLOWN": {
+      "title": "Серебряный шут",
+      "description": "Наберите 45 000 очков и более за одну сессию."
+    },
+    "UYW_GOLD_CARLIN": {
+      "title": "Золотой Карлин",
+      "description": "Проведите идеальную игру на шестерых игроков."
+    },
+    "UYW_EGG_HUNTER": {
+      "title": "Охотник за яйцами",
+      "description": "Взломайте код, чтобы услышать камео Кристины Бейкер!"
+    }
+  }
+}
