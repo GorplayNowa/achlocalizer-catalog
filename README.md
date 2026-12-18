@@ -20,7 +20,7 @@ tools/build_index.py                     генератор index.json (толь
 https://<owner>.github.io/achlocalizer-catalog/v1/index.json
 ```
 
-(для организации `achlocalizer`: `https://achlocalizer.github.io/achlocalizer-catalog/v1/index.json`).
+(для организации `achlocalizer`: `https://gorplaynowa.github.io/achlocalizer-catalog/v1/index.json`).
 
 ## Формат `translation.json`
 
