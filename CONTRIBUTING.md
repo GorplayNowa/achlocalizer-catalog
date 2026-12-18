@@ -35,7 +35,7 @@
 
 ## Создание файла перевода
 
-Сохраните проект в редакторе AchLocalizer и соберите файл перевода через CLI:
+В редакторе AchLocalizer сохраните проект и выберите **«Каталог» → «Опубликовать в каталог…»** либо соберите файл перевода через CLI:
 
 ```powershell
 achloc catalog-bundle project.json --out catalog/v1 --version 1.0.0 --license CC-BY-4.0 --author "Ваше имя"

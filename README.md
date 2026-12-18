@@ -68,7 +68,7 @@ https://gorplaynowa.github.io/achlocalizer-catalog/v1/index.json
 
 ## Как добавить перевод
 
-1. Сохраните проект в редакторе AchLocalizer и соберите файл перевода через CLI (отдельной кнопки публикации в GUI пока нет):
+1. В редакторе AchLocalizer сохраните проект и выберите меню **«Каталог» → «Опубликовать в каталог…»**, либо соберите файл перевода через CLI:
 
    ```powershell
    achloc catalog-bundle project.json --out catalog/v1 \
