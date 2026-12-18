@@ -1,0 +1,100 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "1211630",
+  "game": "The Jackbox Party Pack 7",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:27:05Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "93a0ab9e82b159431525837068788d92cba03c50f0a819adcccbced01997c19a"
+  ],
+  "description": "Предварительный русский перевод достижений для The Jackbox Party Pack 7 (Смехлыст 3, Опорные Точки, ЧемпионАРТ, Дьяволы кроются в деталях, Кругом Слова; по материалам tdot.space).",
+  "entries": {
+    "QUIPLASH3_GET_QUIPLASH_ON_EVERY_ANSWER": {
+      "title": "Смехлыст 3: Доминация",
+      "description": "Получите смехлыст за каждый ответ в первом, втором и третьем раундах."
+    },
+    "QUIPLASH3_GET_QUIPLASH_AGAINST_SCHMITTY": {
+      "title": "Смехлыст 3: Разгром Шмидти",
+      "description": "Получите смехлыст против Шмидти в финальном раунде."
+    },
+    "QUIPLASH3_TRIGGER_A_RESPONSE_FROM_SCHMITTY": {
+      "title": "Смехлыст 3: Секретный Шмидти",
+      "description": "Вызовите ответ Шмидти своим ответом."
+    },
+    "QUIPLASH3_WIN_AFTER_BEING_LAST": {
+      "title": "Смехлыст 3: Из худших в лучшие",
+      "description": "Будьте последним в конце первого или второго раунда, а затем выиграйте игру."
+    },
+    "EVERYDAY_A_RATING": {
+      "title": "Дьяволы кроются в деталях: Идеальные вилы",
+      "description": "Выиграйте игру с оценкой A и выполненными всеми заданиями испытаний."
+    },
+    "EVERYDAY_SELFISH_WINNER": {
+      "title": "Дьяволы кроются в деталях: Ты исключён из семьи",
+      "description": "Самый эгоистичный игрок выиграл игру."
+    },
+    "EVERYDAY_CANCELER": {
+      "title": "Дьяволы кроются в деталях: Ябеда",
+      "description": "Остановите 5 эгоистичных действий за одну игру."
+    },
+    "EVERYDAY_FRIDAY_NIGHT": {
+      "title": "Дьяволы кроются в деталях: Наконец-то пятница",
+      "description": "Сыграйте в пятницу вечером."
+    },
+    "WORLDCHAMPIONS_MATCH_WIN_UNDERDOG": {
+      "title": "ЧемпионАРТ: Узурпатор",
+      "description": "Выиграйте матч в роли аутсайдера."
+    },
+    "WORLDCHAMPIONS_COMEBACK_WIN": {
+      "title": "ЧемпионАРТ: Мастер камбэка",
+      "description": "Выиграйте матч во второй половине, используя персонажа, который проиграл в первой половине."
+    },
+    "WORLDCHAMPIONS_WIN_AUDIENCE_LOSE_ROOM": {
+      "title": "ЧемпионАРТ: Народный чемпион",
+      "description": "Проиграйте голосование комнаты, но наберите более 80% голосов зрителей."
+    },
+    "WORLDCHAMPIONS_LAST_AT_HALF": {
+      "title": "ЧемпионАРТ: Речь в перерыве",
+      "description": "Будьте на последнем месте в перерыве, но в итоге выиграйте игру."
+    },
+    "TALKS_COMPLETE_THREE_GAMES": {
+      "title": "Опорные Точки: Провести конференцию",
+      "description": "Сыграйте 3 игры подряд."
+    },
+    "TALKS_AD_HOMINEM": {
+      "title": "Опорные Точки: Проверка имён",
+      "description": "Проведите презентацию, в названии которой есть имя одного из игроков."
+    },
+    "TALKS_GENEROUS_WIN": {
+      "title": "Опорные Точки: Хорошая карма",
+      "description": "Раздайте больше всего взаимодействий другим игрокам, но всё равно выиграйте игру."
+    },
+    "TALKS_LONG_SPEECH": {
+      "title": "Опорные Точки: Многословность",
+      "description": "Найдите способ провести презентацию длительностью более семи минут."
+    },
+    "BLANKY_AUDIENCE_WIN": {
+      "title": "Кругом Слова: Мозговой штурм",
+      "description": "Выиграйте игру в роли зрителя."
+    },
+    "BLANKY_WIN_WITH_MOST_MY_BAD": {
+      "title": "Кругом Слова: Упс",
+      "description": "Выиграйте игру и наберите больше всего очков «Моя вина»."
+    },
+    "BLANKY_HELPFUL_GUESSES": {
+      "title": "Кругом Слова: Самый полезный угадывающий",
+      "description": "Наберите 1000 очков, помогая полезными догадками."
+    },
+    "BLANKY_EACH_PLAYER_GUESSED_CORRECT": {
+      "title": "Кругом Слова: Мы вместе",
+      "description": "Завершите игру, в которой каждый угадал хотя бы одно ключевое слово."
+    }
+  }
+}

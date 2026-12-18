@@ -1,0 +1,100 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "1552350",
+  "game": "The Jackbox Party Pack 8",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:27:05Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "b1273ab0d54ce85d3d36d0eeb57c953a80a35680731326ab8bcca3e5bebc83e1"
+  ],
+  "description": "Предварительный русский перевод достижений для The Jackbox Party Pack 8 (Рисыч: Анимируй, Колесо ненормальных пропорций, Делай Дело, Шахты Тайн, Эскиз Убийства; по материалам tdot.space).",
+  "entries": {
+    "DRAWFULANIMATE_FOOL_SAME_PLAYER": {
+      "title": "Рисыч: Анимируй: Обмани меня трижды",
+      "description": "Обманите одного и того же игрока три раза за игру."
+    },
+    "DRAWFULANIMATE_USE_ALL_THREE_COLORS": {
+      "title": "Рисыч: Анимируй: Очищение палитры",
+      "description": "Используйте все три цвета в одной анимации."
+    },
+    "DRAWFULANIMATE_PLAY_FRIEND_MODE": {
+      "title": "Рисыч: Анимируй: Доказательство дружбы",
+      "description": "Сыграйте в режиме друзей."
+    },
+    "DRAWFULANIMATE_TYPE_ACHIEVEMENT": {
+      "title": "Рисыч: Анимируй: «Accomplishment»",
+      "description": "Используйте слово «accomplishment» (достижение) в заголовке."
+    },
+    "THEWHEEL_SPIN_WHEN_EVERYONE_CAN_WIN": {
+      "title": "Колесо ненормальных пропорций: Шансы у всех равны",
+      "description": "Крутите колесо, когда у всех игроков достаточно очков для победы."
+    },
+    "THEWHEEL_EARN_EVERY_POWER_SLICE": {
+      "title": "Колесо ненормальных пропорций: Герой сектора силы",
+      "description": "Получите сектор силы в каждом раунде одной игры."
+    },
+    "THEWHEEL_LOTS_OF_POINTS_FROM_ONE_SLICE": {
+      "title": "Колесо ненормальных пропорций: Крупный куш",
+      "description": "Наберите более 10 000 очков за один сектор."
+    },
+    "THEWHEEL_BACK_TO_BACK_WINNER": {
+      "title": "Колесо ненормальных пропорций: Истинное просветление",
+      "description": "Добейтесь, чтобы на ваш вопрос ответили в двух играх подряд."
+    },
+    "JOB_JOB_TWO_SYNERGIES": {
+      "title": "Делай Дело: Полная синергия",
+      "description": "Получите две синергии за один раунд."
+    },
+    "JOB_JOB_THREE_RAINBOWS": {
+      "title": "Делай Дело: За радугой",
+      "description": "Получите радужный бонус во всех трёх раундах."
+    },
+    "JOB_JOB_TAPS": {
+      "title": "Делай Дело: Тык в логотип",
+      "description": "Ткните в логотип 40 раз."
+    },
+    "JOB_JOB_WEEKDAY_PLAYING": {
+      "title": "Делай Дело: С девяти до пяти",
+      "description": "Сыграйте игру в каждый будний день с 9:00 до 17:00."
+    },
+    "POLL_MINE_IN_THE_DARK": {
+      "title": "Шахты Тайн: В темноте",
+      "description": "В первом раунде выберите дверь на восьмом месте с первой попытки."
+    },
+    "POLL_MINE_PERFECT_ROUND": {
+      "title": "Шахты Тайн: Идеальный раунд",
+      "description": "Ваша команда прошла целый раунд, не выбрав ни одной неправильной двери."
+    },
+    "POLL_MINE_ALL_ALONE": {
+      "title": "Шахты Тайн: Совсем один",
+      "description": "Выиграйте игру в одиночку против девяти человек."
+    },
+    "POLL_MINE_VS_THE_WORLD": {
+      "title": "Шахты Тайн: Против всего мира",
+      "description": "В режиме стримера сыграйте против аудитории из 1000 и более зрителей."
+    },
+    "WEAPONS_DRAWN_FLAWLESS_DETECTIVE": {
+      "title": "Эскиз Убийства: Элементарно",
+      "description": "Хотя бы один детектив правильно раскрыл все дела, включая нераскрытые."
+    },
+    "WEAPONS_DRAWN_TEN_TARGETS": {
+      "title": "Эскиз Убийства: Королева бала",
+      "description": "Один сообщник получил 10 попыток убийства."
+    },
+    "WEAPONS_DRAWN_MIDNIGHT_PLAYING": {
+      "title": "Эскиз Убийства: Глухой ночью",
+      "description": "Сыграйте в игру в полночь."
+    },
+    "WEAPONS_DRAWN_SCHMITTY_KILLED": {
+      "title": "Эскиз Убийства: Сорвался",
+      "description": "Сообщник по имени Шмидти был убит."
+    }
+  }
+}
