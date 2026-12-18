@@ -1,0 +1,56 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "2796550",
+  "game": "Rental",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "ea4459bfa39b1aee4b2b645b659f01b8ee4b74eb671089edd2b32f9df0db0ff9"
+  ],
+  "description": "Предварительный русский перевод достижений для «Аренда» (по материалам tdot.space).",
+  "entries": {
+    "WE_ARE_FAMILY": {
+      "title": "Мы — семья",
+      "description": "Поговорите со всей своей семьёй."
+    },
+    "CURIOUS_BUNNY": {
+      "title": "Любопытный зайчик",
+      "description": "Взаимодействуйте со всеми предметами в доме."
+    },
+    "ACROSS_THE_RENTAL_HOUSE": {
+      "title": "Через весь арендованный дом",
+      "description": "Доберитесь до лабиринта."
+    },
+    "BEYOND_THE_RENTAL_HOUSE": {
+      "title": "За пределами арендованного дома",
+      "description": "Доберитесь до ритуального круга."
+    },
+    "SHORT_TERM_RENTAL": {
+      "title": "Краткосрочная аренда",
+      "description": "Пройдите всю игру менее чем за 10 минут."
+    },
+    "THE_RENTAL_GIRL": {
+      "title": "Девочка напрокат",
+      "description": "Получите все остальные достижения."
+    },
+    "WE_ARE_FAMILY_TWICE": {
+      "title": "Мы — семья дважды",
+      "description": "Поговорите со всей семьёй дважды."
+    },
+    "INCREDIBLE_STYLE": {
+      "title": "Невероятный стиль",
+      "description": "Добавьте что-нибудь в свой гардероб."
+    },
+    "BACK_HOME": {
+      "title": "Снова дома",
+      "description": "Завершите первое прохождение."
+    }
+  }
+}

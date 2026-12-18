@@ -1,0 +1,140 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "1495860",
+  "game": "What The Dub?!",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "cc0060538a139371376749639bbe72a338e48b3b87124d4b57148352a2c8d768"
+  ],
+  "description": "Предварительный русский перевод достижений для «Какого ДУБЛЯ?!» (по материалам tdot.space).",
+  "entries": {
+    "COMPLETED_FIRST_GAME": {
+      "title": "Снято!",
+      "description": "Завершите свою первую игру в «Какого ДУБЛЯ?!»."
+    },
+    "NO_VOTES": {
+      "title": "Прокатили",
+      "description": "Не получите ни одного голоса за раунд."
+    },
+    "ALL_VOTES": {
+      "title": "Звезда города",
+      "description": "Получите все голоса в раунде."
+    },
+    "COMPLETED_8_GAMES": {
+      "title": "Супер-8",
+      "description": "Сыграйте 8 игр."
+    },
+    "COMPLETED_16_GAMES": {
+      "title": "16 мм",
+      "description": "Сыграйте 16 игр."
+    },
+    "COMPLETED_35_GAMES": {
+      "title": "35 мм",
+      "description": "Сыграйте 35 игр."
+    },
+    "COMPLETED_70_GAMES": {
+      "title": "Технирама",
+      "description": "Сыграйте 70 игр."
+    },
+    "WIN_EVERY_ROUND": {
+      "title": "Любимец Голливуда",
+      "description": "Выиграйте каждый раунд в игре."
+    },
+    "SAME_PLAYERS_2_GAMES": {
+      "title": "Камео",
+      "description": "Сыграйте две игры подряд с одними и теми же игроками."
+    },
+    "SAME_PLAYERS_5_GAMES": {
+      "title": "Ансамбль",
+      "description": "Сыграйте пять игр подряд с одними и теми же игроками."
+    },
+    "SAME_PLAYERS_10_GAMES": {
+      "title": "Весёлая компания",
+      "description": "Сыграйте десять игр подряд с одними и теми же игроками."
+    },
+    "ONE_WORD_WINNER": {
+      "title": "Слоган",
+      "description": "Выиграйте раунд ответом из одного слова."
+    },
+    "BAD_WORD_FILTER": {
+      "title": "Паинька",
+      "description": "Сыграйте игру с включённым фильтром нецензурных слов."
+    },
+    "MAX_AUDIENCE": {
+      "title": "Блокбастер",
+      "description": "Сыграйте игру с максимальной аудиторией."
+    },
+    "MAX_PLAYERS": {
+      "title": "Аншлаг",
+      "description": "Сыграйте игру с максимальным числом игроков."
+    },
+    "WIN_3_GAMES_IN_ROW": {
+      "title": "Прорыв",
+      "description": "Выиграйте 3 игры подряд."
+    },
+    "WIN_ROUND_LONG_RESPONSE": {
+      "title": "Автор",
+      "description": "Выиграйте раунд ответом длиной не менее 90 символов."
+    },
+    "SUBMIT_FIRST_DUB": {
+      "title": "И запись пошла!",
+      "description": "Отправьте свою первую озвучку."
+    },
+    "NO_VOTES_ALL_GAME": {
+      "title": "В чёрном списке",
+      "description": "Закончите игру со счётом 0."
+    },
+    "MAX_ROUNDS": {
+      "title": "Штатный актёр",
+      "description": "Сыграйте игру с максимальным числом раундов."
+    },
+    "QUICK_DUB_RESPONSE": {
+      "title": "Срочные кадры",
+      "description": "Отправьте озвучку за 5 секунд."
+    },
+    "LAST_SECOND_RESPONSE": {
+      "title": "На последней секунде",
+      "description": "Отправьте озвучку в последнюю секунду."
+    },
+    "INLINE_SFX": {
+      "title": "Шумовик",
+      "description": "Используйте звуковые эффекты в своей озвучке."
+    },
+    "WORST_TO_FIRST": {
+      "title": "Мастер камбэка",
+      "description": "Выиграйте игру, начав последний раунд на последнем месте."
+    },
+    "WIN_GAME_BY_2X": {
+      "title": "Крадущий сцену",
+      "description": "Выиграйте игру, набрав вдвое больше очков, чем игрок на втором месте."
+    },
+    "USE_DEVS_NAME": {
+      "title": "Байопик",
+      "description": "Используйте имя разработчика в ответе."
+    },
+    "MULTIPLE_PEOPLE_SAME_RESPONSE": {
+      "title": "Двойник",
+      "description": "Несколько игроков отправили одинаковый ответ."
+    },
+    "EVERY_WORD_STARTS_SAME_LETTER": {
+      "title": "Авторское кино",
+      "description": "Все слова в ответе начинаются на одну букву."
+    },
+    "WIN_ROUND_TIE": {
+      "title": "Второй банан",
+      "description": "Разделите первое место по очкам за раунд."
+    },
+    "WIN_MULTIPLE_ROUNDS_SAME_RESPONSE": {
+      "title": "Звезда одного хита",
+      "description": "Выиграйте несколько раундов одним и тем же ответом."
+    }
+  }
+}

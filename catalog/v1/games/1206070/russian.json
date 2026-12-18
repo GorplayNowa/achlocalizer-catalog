@@ -1,0 +1,100 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "1206070",
+  "game": "Phonopolis",
+  "language": "russian",
+  "source_language": "english",
+  "version": "1.0.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "TDoT"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "f5f25ea19e18283726df914bfacf94077adb4f93132419557e53298a294ac30a"
+  ],
+  "description": "Русские названия и описания достижений из Steam-схемы игры «Фонополис».",
+  "entries": {
+    "ACH_01_ELDERS": {
+      "title": "Все пялятся на тебя",
+      "description": "Три наблюдателя прячутся в темноте."
+    },
+    "ACH_02_HEADPHONES": {
+      "title": "Услышь собственные мысли",
+      "description": "Игнорирование авторитетов."
+    },
+    "ACH_03_WOMAN": {
+      "title": "Взаперти",
+      "description": "Не с той стороны двери."
+    },
+    "ACH_04_ART_INSPECTOR": {
+      "title": "Художественный инспектор",
+      "description": "Мазки прошлого."
+    },
+    "ACH_05_BROKEN_ARM": {
+      "title": "Без руки",
+      "description": "Воистину безрукий."
+    },
+    "ACH_06_WET_COPS": {
+      "title": "Мокрые полицейские",
+      "description": "Очень тщательная мойка."
+    },
+    "ACH_07_ESCAPE": {
+      "title": "Тихий побег",
+      "description": "Сирены молчали."
+    },
+    "ACH_08_SYNCED": {
+      "title": "Тройственная рутина",
+      "description": "Идеальная синхронизация."
+    },
+    "ACH_09_HALLWAY_SPRINT": {
+      "title": "Коридорный спринт",
+      "description": "Ни секунды не потеряно в бюрократическом лабиринте."
+    },
+    "ACH_10_PHOTO": {
+      "title": "Образцовый гражданин",
+      "description": "Объектив любит тебя."
+    },
+    "ACH_11_CHERRY": {
+      "title": "Вишенка на торте",
+      "description": "Сладкое совершенство."
+    },
+    "ACH_12_MESS": {
+      "title": "Кухонный кошмар",
+      "description": "Полный кулинарный хаос."
+    },
+    "ACH_13_MASTER_CHEF": {
+      "title": "Шеф-повар",
+      "description": "Разрешено к употреблению."
+    },
+    "ACH_14_PLINTH": {
+      "title": "Заводские настройки",
+      "description": "Ось не тронута."
+    },
+    "ACH_15_SILENCE": {
+      "title": "Наслаждение тишиной",
+      "description": "Модернистская композиция."
+    },
+    "ACH_16_LEADER": {
+      "title": "Конец эпохи",
+      "description": "Абсолютный Глас не услышан."
+    },
+    "ACH_17_ETUDY": {
+      "title": "Уличный театр",
+      "description": "Каждый гражданин сыграл свою роль."
+    },
+    "ACH_18_POSTERS": {
+      "title": "Плакатный мальчик",
+      "description": "Полностью проинформирован."
+    },
+    "ACH_19_LOUDSPEEKERS": {
+      "title": "Играющий лидер",
+      "description": "Всесторонняя проверка громкоговорителей."
+    },
+    "ACH_20_ALL": {
+      "title": "Идеальная запись",
+      "description": "Дело закрыто."
+    }
+  }
+}

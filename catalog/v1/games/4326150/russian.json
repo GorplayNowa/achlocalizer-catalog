@@ -1,0 +1,48 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "4326150",
+  "game": "Dead Watch Demo",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "532ba683c074b43d010a92384e85e5adcf711cc67d8861fb7eb900220ddc8672"
+  ],
+  "description": "Предварительный русский перевод достижений для «Мёртвые часы (Демо)» (по материалам tdot.space).",
+  "entries": {
+    "finishChapter1": {
+      "title": "Завершите главу 1",
+      "description": "Не забудьте добавить игру в список желаемого!"
+    },
+    "feedLumi": {
+      "title": "Накормите Люми",
+      "description": "Что вообще любит есть эта девушка?"
+    },
+    "foundGreenRoom": {
+      "title": "Зелёная тайна",
+      "description": "Раскройте секрет зелёной комнаты."
+    },
+    "finishAshmedaiQuest1": {
+      "title": "Зови меня Ашмедэдди",
+      "description": "Выполните просьбы Ашмедая из главы 1."
+    },
+    "WitnessLumisBodyInTwoLocations": {
+      "title": "Одно тело, два места",
+      "description": "Увидьте тело Люми в двух разных местах."
+    },
+    "reachBasement": {
+      "title": "Спуститесь в подвал",
+      "description": "Пахнет как дома — в подвале у мамы."
+    },
+    "killLumi": {
+      "title": "Предательство",
+      "description": "Убейте Люми своими руками."
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "1299690",
+  "game": "Gori: Cuddly Carnage",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "572727cd706e764c8f22a08529aba7311ba55f225bedef36d779352195986804"
+  ],
+  "description": "Предварительный русский перевод достижений для «Гори: Пушистая резня» (по материалам tdot.space).",
+  "entries": {
+    "I_loved_that_ship...": {
+      "title": "Мне нравился этот корабль...",
+      "description": "Начните первый уровень."
+    },
+    "Heart_stopper": {
+      "title": "Сердцеед",
+      "description": "Пройдите уровень 1 и надавайте Тедди по заднице."
+    },
+    "Ow_my_eye": {
+      "title": "Ой, мой глаз",
+      "description": "Пройдите уровень 2 и ткните кому-нибудь в глаз."
+    },
+    "Debugged": {
+      "title": "Отлажено",
+      "description": "Пройдите уровень 3 и раздавите танк с жуками."
+    },
+    "Smells_fishy": {
+      "title": "Пахнет рыбой",
+      "description": "Пройдите уровень 4 и спустите семейку рыб."
+    },
+    "Too_old_for_dolls": {
+      "title": "Слишком взрослый для кукол",
+      "description": "Пройдите уровень 5 и прекратите играть в куклы."
+    },
+    "Escape_from_Al-cat-raz": {
+      "title": "Побег из Аль-Котраза",
+      "description": "Пройдите уровень 6 и разнесите медведя в клочья."
+    },
+    "That_was_clawful": {
+      "title": "Когтистый кошмар",
+      "description": "Пройдите уровень 7 и уничтожьте кошмар."
+    },
+    "Heroes_of_Earth": {
+      "title": "Герои Земли",
+      "description": "Спасите мир от злой крольчихи и пройдите игру!"
+    },
+    "9_lives_are_for_pussy_cats": {
+      "title": "Девять жизней — для кисок",
+      "description": "Умрите больше 9 раз."
+    },
+    "Fit_as_a_Fiddle": {
+      "title": "Здоров как бык",
+      "description": "Улучшите здоровье до максимума."
+    },
+    "Environmental_Hazard": {
+      "title": "Угроза окружающей среде",
+      "description": "Улучшите топливо до максимума."
+    },
+    "Stylish_Hoverboard": {
+      "title": "Стильный ховерборд",
+      "description": "Купите все скины для Ф.Р.Э.Н.К."
+    },
+    "It's_all_in_the_fur": {
+      "title": "Всё дело в шерсти",
+      "description": "Купите все расцветки шерсти для Гори."
+    },
+    "Stylish_Cat": {
+      "title": "Стильный кот",
+      "description": "Купите всю одежду для Гори."
+    },
+    "Shopaholic": {
+      "title": "Шопоголик",
+      "description": "Купите всё в лавке улучшений."
+    },
+    "Death_to_the_Unicorns": {
+      "title": "Смерть единорогам",
+      "description": "Убейте 100 врагов."
+    },
+    "Toy_Mayhem": {
+      "title": "Игрушечный хаос",
+      "description": "Убейте 500 врагов."
+    },
+    "Murder_Party": {
+      "title": "Вечеринка убийств",
+      "description": "Убейте 1000 врагов."
+    },
+    "Cuddly_Carnage": {
+      "title": "Пушистая резня",
+      "description": "Убейте 2000 врагов."
+    },
+    "City_Medalist": {
+      "title": "Городской медалист",
+      "description": "Соберите все золотые звёзды на уровне 1."
+    },
+    "Arcade_Medalist": {
+      "title": "Аркадный медалист",
+      "description": "Соберите все золотые звёзды на уровне 2."
+    },
+    "Factory_Medalist": {
+      "title": "Фабричный медалист",
+      "description": "Соберите все золотые звёзды на уровне 3."
+    },
+    "Aquarium_Medalist": {
+      "title": "Аквариумный медалист",
+      "description": "Соберите все золотые звёзды на уровне 4."
+    },
+    "Doll_House_Medalist": {
+      "title": "Кукольный медалист",
+      "description": "Соберите все золотые звёзды на уровне 5."
+    },
+    "Carnival_Medalist": {
+      "title": "Карнавальный медалист",
+      "description": "Соберите все золотые звёзды на уровне 6."
+    },
+    "Nightmare_Medalist": {
+      "title": "Кошмарный медалист",
+      "description": "Соберите все золотые звёзды на уровне 7."
+    },
+    "Boss_Medalist": {
+      "title": "Босс-медалист",
+      "description": "Соберите все золотые звёзды на уровне 8."
+    },
+    "Legendary_Medalist": {
+      "title": "Легендарный медалист",
+      "description": "Соберите все золотые звёзды на всех уровнях."
+    },
+    "Intro-duck-tion": {
+      "title": "Утко-дукция",
+      "description": "Посмотрите всю вступительную сцену с Крякерсом."
+    },
+    "Purr-fectionist": {
+      "title": "Мурр-фекционист",
+      "description": "Получите все достижения."
+    },
+    "The_Keys_to_Success": {
+      "title": "Ключи к успеху",
+      "description": "Найдите все части ключа, спрятанные на уровнях."
+    },
+    "Savior_of_Unicorns": {
+      "title": "Спаситель единорогов",
+      "description": "Спасите всех оставшихся незаражённых единорогов."
+    },
+    "A_New_Adventure_Can_Begin": {
+      "title": "Новое приключение может начаться",
+      "description": "Найдите ключи, спасите единорогов, откройте дверь и приготовьтесь к новому приключению."
+    }
+  }
+}

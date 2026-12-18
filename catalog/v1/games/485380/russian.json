@@ -1,0 +1,64 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "485380",
+  "game": "Welcome to the Game",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "e9aee4e994756dd8a1a63b0e1df63d287cde3d347aa5dbe6d1fc104df4899773"
+  ],
+  "description": "Предварительный русский перевод достижений для «Добро пожаловать в игру» (по материалам tdot.space).",
+  "entries": {
+    "WTTG_REDRUM": {
+      "title": "REDRUM",
+      "description": "Доберитесь до Красной комнаты."
+    },
+    "WTTG_WHO_AM_I": {
+      "title": "КТО Я",
+      "description": "Доберитесь до секретной концовки «Кто я»."
+    },
+    "WTTG_WHERE_AM_I": {
+      "title": "ГДЕ Я",
+      "description": "Доберитесь до секретной концовки «Где я»."
+    },
+    "WTTG_1337": {
+      "title": "1337",
+      "description": "Пройдите игру, не дав себя взломать."
+    },
+    "WTTG_DEEP_WEB_OUTLAW": {
+      "title": "ПРЕСТУПНИК ГЛУБОКОЙ ПАУТИНЫ",
+      "description": "Пройдите игру за 7 дней."
+    },
+    "WTTG_GOOD_GUY_ADAM": {
+      "title": "#ХорошийПареньАдам",
+      "description": "Пройдите обучение."
+    },
+    "WTTG_DEEP_EXPLORER": {
+      "title": "ГЛУБОКИЙ ИССЛЕДОВАТЕЛЬ",
+      "description": "Посетите все активные сайты Глубокой паутины."
+    },
+    "WTTG_IMPROVER": {
+      "title": "УЛУЧШАТЕЛЬ",
+      "description": "Решите задачу Клаффиса с первой попытки."
+    },
+    "WTTG_THE_DENIER": {
+      "title": "ОТРИЦАТЕЛЬ",
+      "description": "Достигните мастерского уровня инструмента DOS_BLOCKER."
+    },
+    "WTTG_THE_DEVELOPER": {
+      "title": "РАЗРАБОТЧИК",
+      "description": "Достигните мастерского уровня инструмента K3RN3LC0MP1L3R."
+    },
+    "WTTG_THE_CLOUD_CHASER": {
+      "title": "ОХОТНИК ЗА ОБЛАКАМИ",
+      "description": "Достигните мастерского уровня инструмента CloudGrid."
+    }
+  }
+}
