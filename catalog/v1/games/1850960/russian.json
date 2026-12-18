@@ -1,0 +1,100 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "1850960",
+  "game": "The Jackbox Party Pack 9",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:27:05Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "d481a5ddb27b86dcd60c982a89a8f5c4198dc95313e6d4857e39ecec5d6cfd32"
+  ],
+  "description": "Предварительный русский перевод достижений для The Jackbox Party Pack 9 (Бредак 4, Квартиранг, Хламтопия, Безмыслица, Скорсорт; по материалам tdot.space).",
+  "entries": {
+    "FIBBAGE4_FILM_BUFF": {
+      "title": "Бредак 4: Киноман",
+      "description": "Напишите ложь, которая на самом деле правда, отвечая на вопрос о фильме."
+    },
+    "FIBBAGE4_CROWDSOURCED": {
+      "title": "Бредак 4: Краудсорсинг",
+      "description": "Аудитория получает высший возможный ранг счёта в игре с участием как минимум 3 зрителей."
+    },
+    "FIBBAGE4_SWISS_ARMY": {
+      "title": "Бредак 4: Швейцарская ложь",
+      "description": "Напишите ложь, которую выберут для обоих пропусков в финальном раунде."
+    },
+    "FIBBAGE4_SECRETS_OUT": {
+      "title": "Бредак 4: Тайна раскрыта",
+      "description": "Напишите ложь «я наложил в штаны» в раунде «Довольно о тебе» и получите хотя бы 1 голос."
+    },
+    "ROOMERANG_ROOTING": {
+      "title": "Квартиранг: Мы все за тебя болели!",
+      "description": "Вызовите двойное выбывание."
+    },
+    "ROOMERANG_CATFISH": {
+      "title": "Квартиранг: Котфишинг!",
+      "description": "Получите все голоса в быстром раунде."
+    },
+    "ROOMERANG_MADE_NICE": {
+      "title": "Квартиранг: Я сделала всё красиво!",
+      "description": "Сыграйте 3 игры подряд с одними и теми же игроками."
+    },
+    "ROOMERANG_NOT_GOAT": {
+      "title": "Квартиранг: Я не козёл!",
+      "description": "Выиграйте игру, ни разу не выиграв испытание и не выбыв."
+    },
+    "JUNKTOPIA_HAGGLE_SUCCESS": {
+      "title": "Хламтопия: Расчётливая бизнес-жаба",
+      "description": "Успешно сторгуйтесь на товар."
+    },
+    "JUNKTOPIA_PRESENTATION": {
+      "title": "Хламтопия: Экстраверт",
+      "description": "Выберите самостоятельную презентацию своих товаров."
+    },
+    "JUNKTOPIA_MYSTERY_ITEM": {
+      "title": "Хламтопия: Мусор одной жабы",
+      "description": "Получите как минимум 4 голоса, используя таинственный предмет."
+    },
+    "JUNKTOPIA_AUDIENCE_SPELL": {
+      "title": "Хламтопия: Колдовство толпы",
+      "description": "Аудитория применяет заклинание."
+    },
+    "NONSENSORY_POSTER_HITS_GOAL": {
+      "title": "Безмыслица: Утечка газа",
+      "description": "Пройдите 25 раундов без пуканья."
+    },
+    "NONSENSORY_ALL_GUESS_CORRECT": {
+      "title": "Безмыслица: Короткое замыкание",
+      "description": "Все игроки точно угадали один и тот же вопрос."
+    },
+    "NONSENSORY_OVERCONFIDENT": {
+      "title": "Безмыслица: Уверенность юности",
+      "description": "Используйте «Уверенность» каждый раз в одном раунде."
+    },
+    "NONSENSORY_SMART_AUDIENCE": {
+      "title": "Безмыслица: Умница",
+      "description": "Аудитория получает высший ранг."
+    },
+    "QUIXORT_FINAL_ROUND_FIRST_TRY": {
+      "title": "Скорсорт: Выскочка",
+      "description": "Идеально отсортируйте с первой попытки в финальном раунде."
+    },
+    "QUIXORT_TEN_FOREVER_ROUNDS": {
+      "title": "Скорсорт: Человек или машина?",
+      "description": "Пройдите 10 раундов в режиме Quixort Forever."
+    },
+    "QUIXORT_PERFECT_SCORE": {
+      "title": "Скорсорт: Работник месяца",
+      "description": "Наберите идеальный результат в обычном режиме."
+    },
+    "QUIXORT_SPEEDRUN": {
+      "title": "Скорсорт: Стремительное падение",
+      "description": "Побейте время офисного чемпиона Jackbox в режимах Quixort Classic или Quixort Forever."
+    }
+  }
+}
