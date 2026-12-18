@@ -10,6 +10,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 from datetime import datetime, timezone
 from typing import Any
 
@@ -20,6 +21,27 @@ FORMAT_VERSION = 1
 
 def now_iso() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+_TAG_RE = re.compile(r"<\s*/?\s*[a-zA-Z!][^>]*>")
+_SCRIPT_URI_RE = re.compile(r"(?i)(javascript|vbscript)\s*:|data\s*:\s*text/html")
+_URL_RE = re.compile(r"(?i)https?://|www\.")
+_FORBIDDEN_CHARS = set("\u200b\u200c\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2060\u2061\u2062\u2063\u2064\u2066\u2067\u2068\u2069\ufeff\u00ad")
+
+
+def check_text(value: str, field: str, *, max_len: int) -> None:
+    if len(value) > max_len:
+        raise CatalogError(f"{field}: text is too long ({len(value)} > {max_len})")
+    for ch in value:
+        code = ord(ch)
+        if (code < 32 and ch not in "\n\t") or 0x7F <= code <= 0x9F:
+            raise CatalogError(f"{field}: control character U+{code:04X}")
+        if ch in _FORBIDDEN_CHARS:
+            raise CatalogError(f"{field}: invisible/bidi character U+{code:04X}")
+    if _TAG_RE.search(value):
+        raise CatalogError(f"{field}: HTML-like markup is not allowed")
+    if _SCRIPT_URI_RE.search(value):
+        raise CatalogError(f"{field}: dangerous URI scheme")
 
 
 class CatalogError(ValueError):
@@ -46,9 +68,7 @@ def validate_translation(data: Any, *, expected_app_id: str | None = None, expec
     game = data.get("game")
     if not isinstance(game, str) or not game.strip():
         raise CatalogError("game must be a non-empty string")
-    title = data.get("game")
-    if "\x00" in title:
-        raise CatalogError("game contains NUL")
+    check_text(game, "game", max_len=256)
     version = data.get("version")
     if not isinstance(version, str) or not version.strip():
         raise CatalogError("version must be a non-empty string")
@@ -71,8 +91,7 @@ def validate_translation(data: Any, *, expected_app_id: str | None = None, expec
             text = value.get(field, "")
             if not isinstance(text, str):
                 raise CatalogError(f"entry {key}.{field} must be a string")
-            if "\x00" in text:
-                raise CatalogError(f"entry {key}.{field} contains NUL")
+            check_text(text, f"{key}.{field}", max_len=1024 if field == "title" else 8192)
     return data
 
 

@@ -2,21 +2,21 @@ name: Catalog
 
 on:
   push:
-    branches: [main]
+    branches: [release, community]
   pull_request:
+    branches: [release, community]
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: catalog-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  validate-and-build:
+  validate:
+    name: validate
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -34,28 +34,41 @@ jobs:
             echo "catalog/v1/index.json is out of date. Run: python tools/build_index.py catalog/v1 and commit the result."
             exit 1
           fi
-      - name: Commit rebuilt index (main)
-        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
-        run: |
-          if ! git diff --quiet -- catalog/v1/index.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add catalog/v1/index.json
-            git commit -m "chore: rebuild catalog index [skip ci]"
-            git push
-          fi
+
+  release:
+    name: sign release artifact
+    needs: validate
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/release') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/release')
+    runs-on: ubuntu-latest
+    environment: release-signing
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate catalog
+        run: python tools/validate_catalog.py catalog/v1
+      - name: Build index
+        run: python tools/build_index.py catalog/v1
+      - name: Sign index (Ed25519)
+        env:
+          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+        run: python tools/sign_index.py catalog/v1/index.json
       - name: Configure Pages
-        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
-        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: catalog
 
   deploy:
-    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
-    needs: validate-and-build
+    name: deploy Pages
+    needs: release
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/release') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/release')
     runs-on: ubuntu-latest
     environment:
       name: github-pages

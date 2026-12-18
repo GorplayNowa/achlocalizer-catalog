@@ -1,0 +1,5 @@
+# Release/community changes require a trusted maintainer review.
+* @GorplayNowa
+/catalog/ @GorplayNowa
+/tools/ @GorplayNowa
+/.github/ @GorplayNowa

@@ -55,6 +55,17 @@ https://gorplaynowa.github.io/achlocalizer-catalog/v1/index.json
   остаются на исходном языке.
 - `language` — код языка Steam (`russian`, `english`, `german`, …), совпадает с именем файла.
 
+## Безопасность, ветки и подписи
+
+- `community` — открытая ветка для PR сообщества (проверка `validate`, без релиза).
+- `release` — защищённая релизная ветка (PR + одобрение CODEOWNERS, запрет force-push/удаления,
+  только одобренные переводы); только из неё деплоится GitHub Pages.
+- Релизный `catalog/v1/index.json` подписывается Ed25519-ключом в CI; файл подписи
+  `catalog/v1/index.json.sig` и публичный ключ `catalog/v1/index.pub` публикуются рядом с индексом.
+  Клиенты AchLocalizer проверяют подпись индекса и SHA-256 каждого перевода.
+- Валидатор блокирует HTML/скрипты, опасные URI, управляющие/невидимые символы и чрезмерно длинные
+  строки. Подробнее — [SECURITY.md](SECURITY.md), [MAINTAINERS.md](MAINTAINERS.md).
+
 ## Как добавить перевод
 
 1. В редакторе AchLocalizer откройте проект и выберите **Опубликовать в каталог** либо в CLI:
