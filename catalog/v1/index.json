@@ -1,25 +1,215 @@
 {
   "format": "achlocalizer-catalog",
   "format_version": 1,
-  "generated_at": "2026-12-18T12:00:00Z",
+  "generated_at": "2026-12-18T17:09:09Z",
   "base_url": "",
   "entries": [
+    {
+      "app_id": "1206070",
+      "game": "Phonopolis",
+      "language": "russian",
+      "version": "1.0.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/1206070/russian.json",
+      "sha256": "ebd75bae192b19a54b38f36320763d570681c6245724831d028fb4265d234639",
+      "size": 3596,
+      "achievements": 20,
+      "fields": 40,
+      "schema_sha256": [
+        "f5f25ea19e18283726df914bfacf94077adb4f93132419557e53298a294ac30a"
+      ],
+      "authors": [
+        "TDoT"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "1299690",
+      "game": "Gori: Cuddly Carnage",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/1299690/russian.json",
+      "sha256": "a684397e8a73a1b3d7904310fc9e2f3caf0b62e915a92a1a68212db4d28e4bf8",
+      "size": 6642,
+      "achievements": 34,
+      "fields": 68,
+      "schema_sha256": [
+        "572727cd706e764c8f22a08529aba7311ba55f225bedef36d779352195986804"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "1450830",
+      "game": "At Dead Of Night",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/1450830/russian.json",
+      "sha256": "b93fee84dbe2e3d65a10c004ce694794fdf4c3a87b8452268c7c0d5547ba1118",
+      "size": 3366,
+      "achievements": 13,
+      "fields": 26,
+      "schema_sha256": [
+        "44bac64f1b588652cfd0f9fd691386779ba9611fdf6e99d89f52a20894aa8f81"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "1495860",
+      "game": "What The Dub?!",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/1495860/russian.json",
+      "sha256": "3a897901397c294f7cf3ebb2679d0ce8e0992deec10d82140c35ee5860978590",
+      "size": 5676,
+      "achievements": 30,
+      "fields": 60,
+      "schema_sha256": [
+        "cc0060538a139371376749639bbe72a338e48b3b87124d4b57148352a2c8d768"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "1999740",
+      "game": "THE BUTTON",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/1999740/russian.json",
+      "sha256": "7d946287782dc058a3de40bfafc1fccb13803ffb19f8bba115614596548107e5",
+      "size": 2149,
+      "achievements": 10,
+      "fields": 20,
+      "schema_sha256": [
+        "91239c8acaced66845ccde99eb2c0707f133acd8bee88ab94829c94ee0031b8d"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "app_id": "2796550",
+      "game": "Rental",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/2796550/russian.json",
+      "sha256": "cd937ebe325df6eba350b1f0fb27f920aad95b5d04e69779c82beefd15a860be",
+      "size": 2160,
+      "achievements": 9,
+      "fields": 18,
+      "schema_sha256": [
+        "ea4459bfa39b1aee4b2b645b659f01b8ee4b74eb671089edd2b32f9df0db0ff9"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "4157130",
+      "game": "Dark Pals: The 1st Floor",
+      "language": "russian",
+      "version": "1.0.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/4157130/russian.json",
+      "sha256": "e7ad1bdbde94921909a0737732006cf6baa880399ba02ed7f1d5a55ec2ab149c",
+      "size": 5534,
+      "achievements": 27,
+      "fields": 54,
+      "schema_sha256": [
+        "0db2a114f13a77af522ed12b214b215b3e4b4117541f2f6605ac47627ef27ea3"
+      ],
+      "authors": [
+        "TDoT"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "4326150",
+      "game": "Dead Watch Demo",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/4326150/russian.json",
+      "sha256": "7180e77bd6bbf313d6f274200aa5bac84da43bbe36d0fb5f02db204b138f78f8",
+      "size": 1825,
+      "achievements": 7,
+      "fields": 14,
+      "schema_sha256": [
+        "532ba683c074b43d010a92384e85e5adcf711cc67d8861fb7eb900220ddc8672"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "485380",
+      "game": "Welcome to the Game",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/485380/russian.json",
+      "sha256": "c38b4333be848aa79dcb469f2e1d64195757809210416ec67411031d2cf1e3f3",
+      "size": 2508,
+      "achievements": 11,
+      "fields": 22,
+      "schema_sha256": [
+        "e9aee4e994756dd8a1a63b0e1df63d287cde3d347aa5dbe6d1fc104df4899773"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "app_id": "521350",
+      "game": "Use Your Words",
+      "language": "russian",
+      "version": "0.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
+      "path": "games/521350/russian.json",
+      "sha256": "38130ec59ca7b04a09e11612a7ca1cef94c4e063d05b6e0a66c990cef7440d8b",
+      "size": 4588,
+      "achievements": 22,
+      "fields": 44,
+      "schema_sha256": [
+        "84a9718585663019c9d2a6ba3e2008ab24445e250d42040b71ca00b531032203"
+      ],
+      "authors": [
+        "AchLocalizer contributors"
+      ],
+      "license": "CC-BY-NC-SA-4.0"
+    },
     {
       "app_id": "925950",
       "game": "Here Comes Niko!",
       "language": "russian",
-      "version": "1.0.0",
-      "updated_at": "2026-12-18T12:00:00Z",
+      "version": "1.1.0",
+      "updated_at": "2026-12-18T17:09:09Z",
       "path": "games/925950/russian.json",
-      "sha256": "c3308e4d1108734e0f5eea36ab53962adeda7cb4a0d7db52492179955efeeb38",
-      "size": 1654,
+      "sha256": "b4ac425d7c8354dab3ca571d8712038aef1b7659449d8ddde2589b5662c68435",
+      "size": 1702,
       "achievements": 7,
       "fields": 14,
       "schema_sha256": [
         "598374d03d6f9a2bc925eed40e4d7ecd156b249e9132fc7ea2467d3b5a911c92"
       ],
       "authors": [
-        "AchLocalizer contributors"
+        "TDoT"
       ],
       "license": "CC-BY-4.0"
     }

@@ -5,44 +5,44 @@
   "game": "Here Comes Niko!",
   "language": "russian",
   "source_language": "english",
-  "version": "1.0.0",
-  "updated_at": "2026-12-18T12:00:00Z",
+  "version": "1.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
   "authors": [
-    "AchLocalizer contributors"
+    "TDoT"
   ],
   "license": "CC-BY-4.0",
   "schema_sha256": [
     "598374d03d6f9a2bc925eed40e4d7ecd156b249e9132fc7ea2467d3b5a911c92"
   ],
+  "description": "Русские названия и описания достижений из файлов игры «Вот наша Нико!» (Here Comes Niko!, v1.1).",
   "entries": {
     "FROG_FAN": {
-      "title": "Фанат лягушек",
-      "description": "Потолкайте лягушек 1000 раз."
+      "title": "Фанат лягушек.",
+      "description": "Коснуться лягушек 1000 раз."
     },
     "LOST_AT_SEA": {
-      "title": "Потерялся в море",
-      "description": "Попробуйте покинуть остров."
+      "title": "Затерянный в море.",
+      "description": "Попробовать покинуть остров."
     },
     "HOPELESS_ROMANTIC": {
-      "title": "Безнадёжный романтик",
-      "description": "Найдите всех лягушек-красавцев."
+      "title": "Безнадёжный романтик.",
+      "description": "Найти всех красивых лягушат."
     },
     "EMLOYEE_OF_THE_MONTH": {
-      "title": "Сотрудник месяца!",
-      "description": "Соберите все монеты."
+      "title": "Работник месяца!",
+      "description": "Собрать все монеты."
     },
     "BOTTLED_UP": {
-      "title": "Послание в бутылке",
-      "description": "Найдите все послания в бутылках."
+      "title": "В бутылке.",
+      "description": "Найти все послания в бутылках."
     },
     "VOLLEY_DREAMS": {
-      "title": "Волейбольная мечта",
-      "description": "Наберите 10 очков в каждой волейбольной игре."
+      "title": "Воллейбольные мечты.",
+      "description": "Набить 10 очков в каждой воллейбольной игре."
     },
     "SNAIL_FASHION_SHOW": {
-      "title": "Улиточный показ мод",
-      "description": "Соберите все наряды для улиток."
+      "title": "Показ улиточных мод.",
+      "description": "Получить все наряды для улитки."
     }
-  },
-  "description": "Russian achievement localization for Here Comes Niko! (925950)."
+  }
 }

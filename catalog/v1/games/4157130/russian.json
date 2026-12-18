@@ -1,0 +1,128 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "4157130",
+  "game": "Dark Pals: The 1st Floor",
+  "language": "russian",
+  "source_language": "english",
+  "version": "1.0.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "TDoT"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "0db2a114f13a77af522ed12b214b215b3e4b4117541f2f6605ac47627ef27ea3"
+  ],
+  "description": "Русские названия и описания достижений из Steam-схемы игры «Dark Pals: Первый этаж».",
+  "entries": {
+    "ACH_LY_ENTERED": {
+      "title": "Добро пожаловать в «Высь»",
+      "description": "Войдите в холл"
+    },
+    "ACH_FOUND_CHOMPY": {
+      "title": "Кто выпустил собаку?",
+      "description": "Найдите Чомпи Чейси"
+    },
+    "ACH_LB_COMPLETED": {
+      "title": "Как раскрасить дракона",
+      "description": "Пройдите библиотеку"
+    },
+    "ACH_CM_COMPLETED": {
+      "title": "Промытые мозги",
+      "description": "Посмотрите оба видео в кинотеатре"
+    },
+    "ACH_PET_CHOMPY": {
+      "title": "Можно его оставить?",
+      "description": "Погладьте Чомпи Чейси"
+    },
+    "ACH_MD_COMPLETED": {
+      "title": "Маленькая девочка",
+      "description": "Притворитесь спящим, наблюдайте за Бинки и не попадитесь"
+    },
+    "ACH_DR_COMPLETED": {
+      "title": "Кулинарное чудо",
+      "description": "Испеките чернично-банановое печенье с белым шоколадом"
+    },
+    "ACH_SR_COMPLETED": {
+      "title": "Вниз по малышовой норе",
+      "description": "Сбегите от Бинки Дринки"
+    },
+    "ACH_LYS_COMPLETED": {
+      "title": "Единственный путь — ввысь",
+      "description": "Пройдите игру"
+    },
+    "ACH_LY_BALLOONS_POPPED": {
+      "title": "Праздничная хлопушка",
+      "description": "Расстреляйте все шарики с конфетти в холле"
+    },
+    "ACH_LY_CAROUSEL": {
+      "title": "Единственный путь — бабах",
+      "description": "Пройдите испытание на карусели, не промахнувшись ни разу"
+    },
+    "ACH_LY_SOCCER": {
+      "title": "Го-ол!",
+      "description": "Забейте гол с 5 ударов или меньше"
+    },
+    "ACH_LY_SHOOTING_GALLERY": {
+      "title": "Дзинь!",
+      "description": "Сбейте все банки за 4 выстрела или меньше"
+    },
+    "ACH_LB_MAZE": {
+      "title": "Ас лабиринтов",
+      "description": "Пройдите лабиринт в библиотеке за 2 минуты"
+    },
+    "ACH_MD_SHOOTINGRANGE_ROI": {
+      "title": "Чистая выгода",
+      "description": "Пройдите тир с синими чернилами"
+    },
+    "ACH_MD_SHOOTINGRANGE_SHOTS": {
+      "title": "Чистое жульничество",
+      "description": "Пройдите тир, не промахнувшись ни разу"
+    },
+    "ACH_MD_SHOOTINGRANGE_TIME": {
+      "title": "Чернильный пулемет",
+      "description": "Пройдите тир меньше чем за 33 секунды"
+    },
+    "ACH_MD_SLEEP_SURVIVE": {
+      "title": "Никто и не глядел",
+      "description": "Попадитесь на глаза Бинки при подглядывании в комнатах мальчиков, но останьтесь в живых"
+    },
+    "ACH_DR_HORROR": {
+      "title": "Гадость!",
+      "description": "Попробуйте испечь печенье только из ужасных ингредиентов"
+    },
+    "ACH_DR_VEGGIES": {
+      "title": "Спортсмен-огородник",
+      "description": "Попробуйте испечь печенье только из овощей"
+    },
+    "ACH_GE_GHOSTS": {
+      "title": "Воображаемый друг",
+      "description": "Найдите всех детей-призраков"
+    },
+    "ACH_DR_SERPENT": {
+      "title": "Старший брат Инки",
+      "description": "Активируйте щупальце гигантского осьминога в столовой"
+    },
+    "ACH_GE_BARREL_ROLL": {
+      "title": "Сделай бочку",
+      "description": "Выполните мертвую петлю на горке в столовой"
+    },
+    "ACH_LB_GARAND": {
+      "title": "Характерный звук",
+      "description": "Опустошите Инки, чтобы услышать звук выброса гильзы M1 Garand"
+    },
+    "ACH_GE_INK_DRIP": {
+      "title": "Чернильная рана",
+      "description": "Капните чернилами себе на голову — выстрелите в потолок и встаньте под каплями"
+    },
+    "ACH_GE_ENSIGNIAS": {
+      "title": "ДАРК ПАЛС",
+      "description": "Соберите все эмблемы Дарк Палс"
+    },
+    "ACH_KREW_TEDDIES": {
+      "title": "Один из нас",
+      "description": "Найдите и выстрелите во все игрушки Nightmare Teddies от KREW"
+    }
+  }
+}

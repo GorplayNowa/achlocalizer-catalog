@@ -1,0 +1,60 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "1999740",
+  "game": "THE BUTTON",
+  "language": "russian",
+  "source_language": "english",
+  "version": "0.1.0",
+  "updated_at": "2026-12-18T17:09:09Z",
+  "authors": [
+    "AchLocalizer contributors"
+  ],
+  "license": "CC-BY-4.0",
+  "schema_sha256": [
+    "91239c8acaced66845ccde99eb2c0707f133acd8bee88ab94829c94ee0031b8d"
+  ],
+  "description": "Предварительный русский перевод достижений для «КНОПКА» (по материалам tdot.space).",
+  "entries": {
+    "SCORE_5": {
+      "title": "Только начало.",
+      "description": "Наберите 5 очков."
+    },
+    "SCORE_10": {
+      "title": "Большинство доходит до этого.",
+      "description": "Наберите 10 очков."
+    },
+    "SCORE_15": {
+      "title": "Не сдавайтесь сейчас.",
+      "description": "Наберите 15 очков."
+    },
+    "SCORE_20": {
+      "title": "Это сложнее, чем кажется.",
+      "description": "Наберите 20 очков."
+    },
+    "SCORE_25": {
+      "title": "Не зазнавайтесь.",
+      "description": "Наберите 25 очков."
+    },
+    "SCORE_30": {
+      "title": "Сегодня ваш счастливый день.",
+      "description": "Наберите 30 очков."
+    },
+    "RESET_UNDER_5": {
+      "title": "Не переживайте, это может случиться с каждым.",
+      "description": "Сбросьте счёт, набрав меньше 5 очков."
+    },
+    "RESET_UNDER_3": {
+      "title": "Быстрее — не всегда лучше.",
+      "description": "Сбросьте счёт, набрав меньше 3 очков."
+    },
+    "TOTAL_RESETS_50": {
+      "title": "Продолжайте пытаться.",
+      "description": "Сбросьте счёт 50 раз."
+    },
+    "TOTAL_SCORE_500": {
+      "title": "Что вас останавливает?",
+      "description": "Нажмите на кнопку 500 раз."
+    }
+  }
+}
