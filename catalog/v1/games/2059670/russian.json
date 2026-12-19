@@ -1,0 +1,200 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "2059670",
+  "game": "Moss: Book II",
+  "language": "russian",
+  "source_language": "english",
+  "version": "1.0.0",
+  "updated_at": "2026-12-19T00:09:15Z",
+  "authors": [
+    "TDoT"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "11e11578483a3ab3dafe9a995d53235da594b7b6fe103387e5dbb1afa43e9c87"
+  ],
+  "description": "Русские названия и описания достижений из Steam-схемы игры «Moss: Book II».",
+  "entries": {
+    "ACH_MOSS2_SCROLL_FIRST": {
+      "title": "Утерянное",
+      "description": "Найдите первый забытый фрагмент."
+    },
+    "ACH_MOSS2_WINDOW_ONE": {
+      "title": "Реставратор",
+      "description": "Восстановите один витраж."
+    },
+    "ACH_MOSS2_WINDOW_THREE": {
+      "title": "Вечное сияние",
+      "description": "Восстановите три витража."
+    },
+    "ACH_MOSS2_WINDOW_ALL": {
+      "title": "Смотритель",
+      "description": "Восстановите все витражи."
+    },
+    "ACH_MOSS2_BOSS_CONSERVATORY": {
+      "title": "Хранитель чар",
+      "description": "Победите хранителя в оранжерее."
+    },
+    "ACH_MOSS2_BOSS_WARDEN": {
+      "title": "Грохот из глубин",
+      "description": "Победите Надзирателя в литейном цеху."
+    },
+    "ACH_MOSS2_BOSS_TYLAN": {
+      "title": "Опаленные крылья",
+      "description": "Победите филина Тайлена на вершине."
+    },
+    "ACH_MOSS2_LOCATION_CASTLE": {
+      "title": "Замок",
+      "description": "Вместе с Квилл доберитесь до входа в замок."
+    },
+    "ACH_MOSS2_LOCATION_SPRITEREALM": {
+      "title": "Королевство эльфов",
+      "description": "Вместе с Квилл доберитесь до королевства эльфов."
+    },
+    "ACH_MOSS2_LOCATION_GARDEN": {
+      "title": "Сад",
+      "description": "Вместе с Квилл доберитесь до сада."
+    },
+    "ACH_MOSS2_LOCATION_CONSERVATORY": {
+      "title": "Оранжерея",
+      "description": "Вместе с Квилл доберитесь до оранжереи."
+    },
+    "ACH_MOSS2_LOCATION_MOUNTAINS": {
+      "title": "Горы",
+      "description": "Встретьтесь с Сахимой в горах."
+    },
+    "ACH_MOSS2_LOCATION_DEPTHS": {
+      "title": "Глубины",
+      "description": "Вместе с Сахимой доберитесь до глубин замка."
+    },
+    "ACH_MOSS2_LOCATION_FOUNDRY": {
+      "title": "Литейный цех",
+      "description": "Вместе с Квилл доберитесь до литейного цеха."
+    },
+    "ACH_MOSS2_LOCATION_PINNACLE": {
+      "title": "Вершина",
+      "description": "Вместе с Квилл поднимитесь на вершину."
+    },
+    "ACH_MOSS2_PLOT_NATUREATTUNE": {
+      "title": "Сила земли",
+      "description": "Получите способность «Гармония природы» в королевстве эльфов."
+    },
+    "ACH_MOSS2_PLOT_SWORDDASH": {
+      "title": "Вжух",
+      "description": "Получите способность «Рывок с мечом» в оранжерее."
+    },
+    "ACH_MOSS2_PLOT_CHAKRAM": {
+      "title": "Ищи-свищи",
+      "description": "Используйте способность «Заряженная чакра» в горах."
+    },
+    "ACH_MOSS2_PLOT_HAMMER": {
+      "title": "Жим стоя",
+      "description": "Получите в литейном цеху Молот Кариэля."
+    },
+    "ACH_MOSS2_DUSTDOOR_ONE": {
+      "title": "Археолог",
+      "description": "В первый раз войдите в святилище реликвий."
+    },
+    "ACH_MOSS2_DUSTDOOR_THREE": {
+      "title": "Дипломированный археолог",
+      "description": "Войдите в последнее святилище реликвий."
+    },
+    "ACH_MOSS2_TUTORIAL_FIGHT": {
+      "title": "Битва начинается",
+      "description": "Победите скрипников по дороге к трону."
+    },
+    "ACH_MOSS2_TUTORIAL_HEAL": {
+      "title": "Друг познается в беде",
+      "description": "Впервые исцелите Квилл при помощи силы Читателя."
+    },
+    "ACH_MOSS2_WEAPON_CHAKRAM": {
+      "title": "Туда и обратно",
+      "description": "Дважды поразите металлического врага одной и той же заряженной атакой чакры."
+    },
+    "ACH_MOSS2_WEAPON_HAMMER": {
+      "title": "Мышь-громовержец",
+      "description": "Одолейте трех металлических врагов одним ударом засадного молота."
+    },
+    "ACH_MOSS2_WEAPON_SWORD": {
+      "title": "Один на всех",
+      "description": "Победите трех металлических врагов одним рывком с мечом."
+    },
+    "ACH_MOSS2_ENEMY_TICKER": {
+      "title": "Цепная реакция",
+      "description": "Уничтожьте взрывыша при помощи управляемого взрывыша."
+    },
+    "ACH_MOSS2_ENEMY_SCREECHER": {
+      "title": "Катись обратно",
+      "description": "Скиньте скрипника с обрыва."
+    },
+    "ACH_MOSS2_ENEMY_SCORCHER": {
+      "title": "Дуэль!",
+      "description": "Уничтожьте огневика при помощи управляемого огневика."
+    },
+    "ACH_MOSS2_ENEMY_LOBBER": {
+      "title": "Сапер",
+      "description": "Уничтожьте металлического врага при помощи управляемого бомбардира."
+    },
+    "ACH_MOSS2_ENEMY_PILLBUG": {
+      "title": "Крутится-вертится",
+      "description": "Заставьте управляемого потрошителя непрерывно катиться."
+    },
+    "ACH_MOSS2_ENEMY_ARMORED": {
+      "title": "Щелкунчик",
+      "description": "Уничтожьте бронированного скрипника при помощи поршня."
+    },
+    "ACH_MOSS2_ENEMY_INTERCEPT": {
+      "title": "Управляемые доспехи",
+      "description": "Блокируйте атаку с помощью управляемого металлического противника."
+    },
+    "ACH_MOSS2_BOND_1": {
+      "title": "Повело",
+      "description": "Доведите Квилл до головокружения."
+    },
+    "ACH_MOSS2_BOND_2": {
+      "title": "Красота — страшная сила",
+      "description": "Измените облик Квилл."
+    },
+    "ACH_MOSS2_BOND_3": {
+      "title": "Головокружение",
+      "description": "Зарядите оружие Квилл в условиях измененной гравитации."
+    },
+    "ACH_MOSS2_BOND_4": {
+      "title": "Беззаботное королевство",
+      "description": "Найдите запечатанную дверь в другое королевство."
+    },
+    "ACH_MOSS2_BOND_5": {
+      "title": "Мастер на все руки",
+      "description": "Уничтожьте металлических врагов, быстро перепробовав все виды оружия."
+    },
+    "ACH_MOSS2_BOND_6": {
+      "title": "С такими друзьями и враги не нужны",
+      "description": "Пройдите историю Сахимы без единой смерти."
+    },
+    "ACH_MOSS2_BOND_REUNITED": {
+      "title": "Неразрывные узы",
+      "description": "Воссоединитесь с Квилл."
+    },
+    "ACH_MOSS2_INCREMENTAL1": {
+      "title": "Лучше, чем пупырка",
+      "description": "Сломайте много объектов при помощи силы Читателя."
+    },
+    "ACH_MOSS2_INCREMENTAL2": {
+      "title": "Газонокосильщица",
+      "description": "Срежьте много травы мечом Квилл."
+    },
+    "ACH_MOSS2_HALF_RELICDUST": {
+      "title": "Небольшая уборка",
+      "description": "Соберите половину пыли реликвий."
+    },
+    "ACH_MOSS2_RELICDUST": {
+      "title": "Пылесос",
+      "description": "Соберите всю пыль реликвий."
+    },
+    "ACH_MOSS2_GAMECOMPLETE": {
+      "title": "Вы спасли Мосс",
+      "description": "Закончите прохождение второй книги Мосс"
+    }
+  }
+}

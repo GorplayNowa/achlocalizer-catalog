@@ -1,0 +1,113 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "846470",
+  "game": "Moss",
+  "language": "russian",
+  "source_language": "english",
+  "version": "1.0.0",
+  "updated_at": "2026-12-19T00:09:15Z",
+  "authors": [
+    "TDoT"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "539647b5958e556fd320b72882014c37891c63955d4b5df1006de8cca5acb6b5"
+  ],
+  "description": "Русские названия достижений для «Moss» (Book I) из перевода TDoT; непереведённые достижения и описания остаются на английском.",
+  "entries": {
+    "ACH_FORGOTTENPIECES": {
+      "title": "Фрагмент судьбы"
+    },
+    "ACH_GLIMPSEINTOTHEPAST": {
+      "title": "Замысел Автора"
+    },
+    "ACH_DUSTCOLLECTOR1": {
+      "title": "Пылесборник I"
+    },
+    "ACH_DUSTCOLLECTOR2": {
+      "title": "Пылесборник II"
+    },
+    "ACH_WHATREMAINSOFPOWER": {
+      "title": "Остатки былой силы"
+    },
+    "ACH_FIRSTTRIAL": {
+      "title": "Первое испытание"
+    },
+    "ACH_BATTLEFORCONTROL": {
+      "title": "Битва за контроль"
+    },
+    "ACH_TOOLSOFTHEENEMY": {
+      "title": "Орудия врага"
+    },
+    "ACH_YOUSCAREDME": {
+      "title": "Я не боюсь!"
+    },
+    "ACH_HIGHFIVE": {
+      "title": "Отличная работа, друг!"
+    },
+    "ACH_CANTWASTETIME": {
+      "title": "Животных не гладить"
+    },
+    "ACH_CREATIVEINSIGHT": {
+      "title": "Творческая интрига"
+    },
+    "ACH_CLEVERSHOOTING": {
+      "title": "Ловкий выстрел"
+    },
+    "ACH_FORGEDMASTRO": {
+      "title": "Кованый боец"
+    },
+    "ACH_PROTECTOROFTHEREALM": {
+      "title": "Защитник королевства"
+    },
+    "ACH_TWOFOLD": {
+      "title": "Спасибо."
+    },
+    "ACH_PUBSMASH": {
+      "title": "Разгром в пабе!"
+    },
+    "ACH_UNLIKELYHERO": {
+      "title": "Непримечательный герой"
+    },
+    "ACH_GHOSTINTHEROOM": {
+      "title": "Фантомный крушитель"
+    },
+    "ACH_HEDGEKNIGHT": {
+      "title": "Странствующий рыцарь"
+    },
+    "ACH_THORNINOURSIDE": {
+      "title": "Заноза в боку"
+    },
+    "ACH_SACREDOATH": {
+      "title": "Священная клятва"
+    },
+    "ACH_ARCANEKEY": {
+      "title": "Мистический ключ"
+    },
+    "ACH_THECLEARING": {
+      "title": "Лужайка"
+    },
+    "ACH_THEMIRE": {
+      "title": "Непроходимая Трясина"
+    },
+    "ACH_THETEMPLE": {
+      "title": "Храм Трясины"
+    },
+    "ACH_NAMELHOOKMINES": {
+      "title": "Горнодобывающая компания «Малькрюк»"
+    },
+    "ACH_SCORCHEDCITY": {
+      "title": "Заброшенный город"
+    },
+    "ACH_THEASCENT": {
+      "title": "Восхождение"
+    },
+    "ACH_NEWHOPE": {
+      "title": "Многообещающее начало"
+    },
+    "ACH_QUESTHUB": {
+      "title": "Сумеречный сад"
+    }
+  }
+}
