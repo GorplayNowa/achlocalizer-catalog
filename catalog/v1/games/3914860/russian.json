@@ -1,0 +1,175 @@
+{
+  "format": "achlocalizer-translation",
+  "format_version": 1,
+  "app_id": "3914860",
+  "game": "Moss: The Forgotten Relic",
+  "language": "russian",
+  "source_language": "english",
+  "version": "1.0.0",
+  "updated_at": "2026-12-19T00:09:15Z",
+  "authors": [
+    "TDoT"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "schema_sha256": [
+    "6473b27003eb21ab9c90e35acf52f7ccf0612a2945245bac93dfaf580ee0afd6"
+  ],
+  "description": "Русские названия и описания достижений для «Moss: The Forgotten Relic»: Book II — из Steam-схемы, названия Book I — перевод TDoT; непереведённые строки остаются на английском.",
+  "entries": {
+    "ACH_FORGOTTENPIECES": {
+      "title": "Фрагмент судьбы"
+    },
+    "ACH_GLIMPSEINTOTHEPAST": {
+      "title": "Замысел Автора"
+    },
+    "ACH_DUSTCOLLECTOR1": {
+      "title": "Пылесборник I"
+    },
+    "ACH_DUSTCOLLECTOR2": {
+      "title": "Пылесборник II"
+    },
+    "ACH_WHATREMAINSOFPOWER": {
+      "title": "Остатки былой силы"
+    },
+    "ACH_HIGHFIVE": {
+      "title": "Отличная работа, друг!"
+    },
+    "ACH_FORGEDMASTRO": {
+      "title": "Кованый боец"
+    },
+    "ACH_PROTECTOROFTHEREALM": {
+      "title": "Защитник королевства"
+    },
+    "ACH_PUBSMASH": {
+      "title": "Разгром в пабе!"
+    },
+    "ACH_UNLIKELYHERO": {
+      "title": "Непримечательный герой"
+    },
+    "ACH_ARCANEKEY": {
+      "title": "Мистический ключ"
+    },
+    "ACH_NEWHOPE": {
+      "title": "Многообещающее начало"
+    },
+    "ACH_QUESTHUB": {
+      "title": "Сумеречный сад"
+    },
+    "ACH_MOSS2_WINDOW_ONE": {
+      "title": "Реставратор",
+      "description": "Восстановите один витраж."
+    },
+    "ACH_MOSS2_WINDOW_THREE": {
+      "title": "Вечное сияние",
+      "description": "Восстановите три витража."
+    },
+    "ACH_MOSS2_WINDOW_ALL": {
+      "title": "Смотритель",
+      "description": "Восстановите все витражи."
+    },
+    "ACH_MOSS2_BOSS_CONSERVATORY": {
+      "title": "Хранитель чар",
+      "description": "Победите хранителя в оранжерее."
+    },
+    "ACH_MOSS2_BOSS_WARDEN": {
+      "title": "Грохот из глубин",
+      "description": "Победите Надзирателя в литейном цеху."
+    },
+    "ACH_MOSS2_BOSS_TYLAN": {
+      "title": "Опаленные крылья",
+      "description": "Победите филина Тайлена на вершине."
+    },
+    "ACH_MOSS2_PLOT_NATUREATTUNE": {
+      "title": "Сила земли",
+      "description": "Получите способность «Гармония природы» в королевстве эльфов."
+    },
+    "ACH_MOSS2_PLOT_SWORDDASH": {
+      "title": "Вжух",
+      "description": "Получите способность «Рывок с мечом» в оранжерее."
+    },
+    "ACH_MOSS2_PLOT_HAMMER": {
+      "title": "Жим стоя",
+      "description": "Получите в литейном цеху Молот Кариэля."
+    },
+    "ACH_MOSS2_DUSTDOOR_ONE": {
+      "title": "Археолог",
+      "description": "В первый раз войдите в святилище реликвий."
+    },
+    "ACH_MOSS2_DUSTDOOR_THREE": {
+      "title": "Дипломированный археолог",
+      "description": "Войдите в последнее святилище реликвий."
+    },
+    "ACH_MOSS2_WEAPON_CHAKRAM": {
+      "title": "Туда и обратно",
+      "description": "Дважды поразите металлического врага одной и той же заряженной атакой чакры."
+    },
+    "ACH_MOSS2_WEAPON_HAMMER": {
+      "title": "Мышь-громовержец",
+      "description": "Одолейте трех металлических врагов одним ударом засадного молота."
+    },
+    "ACH_MOSS2_WEAPON_SWORD": {
+      "title": "Один на всех",
+      "description": "Победите трех металлических врагов одним рывком с мечом."
+    },
+    "ACH_MOSS2_ENEMY_TICKER": {
+      "title": "Цепная реакция",
+      "description": "Уничтожьте взрывыша при помощи управляемого взрывыша."
+    },
+    "ACH_MOSS2_ENEMY_SCREECHER": {
+      "title": "Катись обратно",
+      "description": "Скиньте скрипника с обрыва."
+    },
+    "ACH_MOSS2_ENEMY_SCORCHER": {
+      "title": "Дуэль!",
+      "description": "Уничтожьте огневика при помощи управляемого огневика."
+    },
+    "ACH_MOSS2_ENEMY_LOBBER": {
+      "title": "Сапер",
+      "description": "Уничтожьте металлического врага при помощи управляемого бомбардира."
+    },
+    "ACH_MOSS2_ENEMY_PILLBUG": {
+      "title": "Крутится-вертится",
+      "description": "Заставьте управляемого потрошителя непрерывно катиться."
+    },
+    "ACH_MOSS2_ENEMY_ARMORED": {
+      "title": "Щелкунчик",
+      "description": "Уничтожьте бронированного скрипника при помощи поршня."
+    },
+    "ACH_MOSS2_ENEMY_INTERCEPT": {
+      "title": "Управляемые доспехи",
+      "description": "Блокируйте атаку с помощью управляемого металлического противника."
+    },
+    "ACH_MOSS2_BOND_2": {
+      "title": "Красота — страшная сила",
+      "description": "Измените облик Квилл."
+    },
+    "ACH_MOSS2_BOND_4": {
+      "title": "Беззаботное королевство",
+      "description": "Найдите запечатанную дверь в другое королевство."
+    },
+    "ACH_MOSS2_BOND_5": {
+      "title": "Мастер на все руки",
+      "description": "Уничтожьте металлических врагов, быстро перепробовав все виды оружия."
+    },
+    "ACH_MOSS2_BOND_6": {
+      "title": "С такими друзьями и враги не нужны",
+      "description": "Пройдите историю Сахимы без единой смерти."
+    },
+    "ACH_MOSS2_BOND_REUNITED": {
+      "title": "Неразрывные узы",
+      "description": "Воссоединитесь с Квилл."
+    },
+    "ACH_MOSS2_HALF_RELICDUST": {
+      "title": "Небольшая уборка",
+      "description": "Соберите половину пыли реликвий."
+    },
+    "ACH_MOSS2_RELICDUST": {
+      "title": "Пылесос",
+      "description": "Соберите всю пыль реликвий."
+    },
+    "ACH_MOSS2_GAMECOMPLETE": {
+      "title": "Вы спасли Мосс",
+      "description": "Закончите прохождение второй книги Мосс"
+    }
+  }
+}
