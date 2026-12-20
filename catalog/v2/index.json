@@ -1,7 +1,7 @@
 {
   "format": "achlocalizer-catalog",
   "format_version": 2,
-  "generated_at": "2026-12-19T00:09:15Z",
+  "generated_at": "2026-12-20T19:27:48Z",
   "base_url": "",
   "profiles": {
     "tdot-ru": {
@@ -171,11 +171,11 @@
       "language": "russian",
       "profile_id": "tdot-ru",
       "team": "TDoT",
-      "version": "0.1.0",
-      "updated_at": "2026-12-18T17:09:09Z",
+      "version": "0.2.0",
+      "updated_at": "2026-12-20T19:27:48Z",
       "path": "teams/tdot-ru/games/1999740.json",
-      "sha256": "5495adbb4b2e2d686db46f781fcdc4116899b5fecc43508dacf623b60c237530",
-      "size": 2162,
+      "sha256": "d270c79a5e28c396672115210b0ff57cc893dcd1c7a7e3cf0c8bccb714ea3460",
+      "size": 2095,
       "achievements": 10,
       "fields": 20,
       "schema_sha256": [
@@ -213,11 +213,11 @@
       "language": "russian",
       "profile_id": "tdot-ru",
       "team": "TDoT",
-      "version": "0.1.0",
-      "updated_at": "2026-12-18T17:09:09Z",
+      "version": "0.2.0",
+      "updated_at": "2026-12-20T19:27:48Z",
       "path": "teams/tdot-ru/games/2796550.json",
-      "sha256": "8ef3a253028e92b2f891b48b8eeb13328c08c1d37fb7309c636ba799ad88cc32",
-      "size": 2173,
+      "sha256": "d18be12ea651194d4a9f4ce62b54c8834d62be8255f48e277fb211ce30e192ca",
+      "size": 2155,
       "achievements": 9,
       "fields": 18,
       "schema_sha256": [
