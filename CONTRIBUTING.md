@@ -19,26 +19,26 @@
 
 ## Что можно присылать
 
-- Новые переводы достижений в формате `achlocalizer-translation` v1.
+- Новые переводы достижений в формате `achlocalizer-translation` v2.
 - Исправления и обновления уже существующих переводов (увеличьте `version` и обновите
   `updated_at`).
 
 ## Требования к PR
 
-- Файл лежит по пути `catalog/v1/games/<appid>/<language>.json`.
+- Файл лежит по пути `catalog/v2/teams/<profile_id>/games/<appid>.json`.
 - `app_id` совпадает с именем папки, `language` — с именем файла.
 - `entries` содержит только непустые переводы, ключи — стабильные ID достижений
   (API-имена из схемы Steam).
 - В PR нет исходных схем Steam, готовых `.bin`, ключей API и личных данных.
-- `python tools/validate_catalog.py catalog/v1` и
-  `python tools/build_index.py catalog/v1` проходят без ошибок.
+- `python tools/validate_catalog.py catalog/v2` и
+  `python tools/build_index.py catalog/v2` проходят без ошибок.
 
 ## Создание файла перевода
 
 В редакторе AchLocalizer сохраните проект и выберите **«Каталог» → «Опубликовать в каталог…»** либо соберите файл перевода через CLI:
 
 ```powershell
-achloc catalog-bundle project.json --out catalog/v1 --version 1.0.0 --license CC-BY-4.0 --author "Ваше имя"
+achloc catalog-bundle project.json --out catalog/v2 --version 1.0.0 --license CC-BY-4.0 --author "Ваше имя"
 ```
 
 CI проверит формат и соберёт `index.json` автоматически.
