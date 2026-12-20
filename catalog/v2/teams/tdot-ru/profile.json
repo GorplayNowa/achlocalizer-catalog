@@ -1,0 +1,12 @@
+{
+  "format": "achlocalizer-profile",
+  "format_version": 1,
+  "id": "tdot-ru",
+  "team": "TDoT",
+  "language": "russian",
+  "created_at": "2026-12-18T17:09:09Z",
+  "description": "Русские переводы достижений от команды TDoT.",
+  "license": "CC-BY-NC-SA-4.0",
+  "rules_url": "",
+  "glossary_url": ""
+}

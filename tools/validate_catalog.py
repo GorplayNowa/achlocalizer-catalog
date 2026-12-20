@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate all translation files in a catalog directory (stdlib only)."""
+"""Validate all profiles and translation files in a catalog v2 directory (stdlib only)."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     catalog_dir = args[0]
     try:
-        entries, errors = scan_catalog(catalog_dir)
+        profiles, entries, errors = scan_catalog(catalog_dir)
     except CatalogError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
@@ -24,11 +24,21 @@ def main(argv: list[str] | None = None) -> int:
         for error in errors:
             print("  - " + error, file=sys.stderr)
         return 1
-    print(f"Catalog OK: {len(entries)} translations, {sum(e['achievements'] for e in entries)} achievements, "
-          f"{sum(e['fields'] for e in entries)} fields")
+    if not profiles:
+        print("ERROR: no profiles found", file=sys.stderr)
+        return 1
+    print(
+        f"Catalog OK: {len(profiles)} profiles, {len(entries)} translations, "
+        f"{sum(e['achievements'] for e in entries)} achievements, {sum(e['fields'] for e in entries)} fields"
+    )
+    for profile in profiles.values():
+        count = sum(1 for e in entries if e["profile_id"] == profile["id"])
+        print(f"  profile {profile['id']}  {profile['team']} [{profile['language']}]: {count} games")
     for entry in entries:
-        print(f"  {entry['app_id']}  {entry['game']}  [{entry['language']}]  v{entry['version']}  "
-              f"{entry['achievements']} achievements")
+        print(
+            f"  {entry['app_id']}  {entry['game']}  [{entry['profile_id']}]  v{entry['version']}  "
+            f"{entry['achievements']} achievements"
+        )
     return 0
 
 

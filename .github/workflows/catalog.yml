@@ -24,14 +24,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate catalog
-        run: python tools/validate_catalog.py catalog/v1
+        run: python tools/validate_catalog.py catalog/v2
       - name: Build index
-        run: python tools/build_index.py catalog/v1
+        run: python tools/build_index.py catalog/v2
       - name: Check index is up to date (PR)
         if: github.event_name == 'pull_request'
         run: |
-          if ! git diff --quiet -- catalog/v1/index.json; then
-            echo "catalog/v1/index.json is out of date. Run: python tools/build_index.py catalog/v1 and commit the result."
+          if ! git diff --quiet -- catalog/v2/index.json; then
+            echo "catalog/v2/index.json is out of date. Run: python tools/build_index.py catalog/v2 and commit the result."
             exit 1
           fi
 
@@ -51,13 +51,13 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate catalog
-        run: python tools/validate_catalog.py catalog/v1
+        run: python tools/validate_catalog.py catalog/v2
       - name: Build index
-        run: python tools/build_index.py catalog/v1
+        run: python tools/build_index.py catalog/v2
       - name: Sign index (Ed25519)
         env:
           CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
-        run: python tools/sign_index.py catalog/v1/index.json
+        run: python tools/sign_index.py catalog/v2/index.json
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
