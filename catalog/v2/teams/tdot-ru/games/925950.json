@@ -1,10 +1,11 @@
 {
   "format": "achlocalizer-translation",
-  "format_version": 1,
+  "format_version": 2,
   "app_id": "925950",
   "game": "Here Comes Niko!",
   "language": "russian",
-  "source_language": "english",
+  "profile_id": "tdot-ru",
+  "team": "TDoT",
   "version": "1.1.0",
   "updated_at": "2026-12-18T17:09:09Z",
   "authors": [
