@@ -1,10 +1,11 @@
 {
   "format": "achlocalizer-translation",
-  "format_version": 1,
+  "format_version": 2,
   "app_id": "4326150",
   "game": "Dead Watch Demo",
   "language": "russian",
-  "source_language": "english",
+  "profile_id": "tdot-ru",
+  "team": "TDoT",
   "version": "0.1.0",
   "updated_at": "2026-12-18T17:09:09Z",
   "authors": [

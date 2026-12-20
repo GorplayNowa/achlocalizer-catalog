@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-"""Build catalog/v1/index.json from games/<appid>/<lang>.json (stdlib only).
+"""Build catalog/v2/index.json from teams/<profile>/games/<appid>.json (stdlib only).
 
 Usage:
     python tools/build_index.py <catalog-dir> [--base-url URL] [--output PATH] [--check]
-
-With --check the generated index is compared to the existing index.json and
-the exit code is 1 when it differs.  Without an explicit --output the index is
-written to <catalog-dir>/index.json.
 """
 
 from __future__ import annotations
@@ -20,11 +16,12 @@ from index_common import CATALOG_FORMAT, FORMAT_VERSION, CatalogError, now_iso, 
 
 
 def build_index(catalog_dir: str, *, base_url: str = "", generated_at: str | None = None) -> dict[str, Any]:
-    entries, errors = scan_catalog(catalog_dir)
+    profiles, entries, errors = scan_catalog(catalog_dir)
     if errors:
         raise CatalogError("; ".join(errors))
     if generated_at is None:
         stamps = [e["updated_at"] for e in entries if e.get("updated_at")]
+        stamps += [p["created_at"] for p in profiles.values() if p.get("created_at")]
         generated_at = max(stamps) if stamps else now_iso()
     base = (base_url or "").strip()
     if base and not base.endswith("/"):
@@ -34,6 +31,7 @@ def build_index(catalog_dir: str, *, base_url: str = "", generated_at: str | Non
         "format_version": FORMAT_VERSION,
         "generated_at": generated_at,
         "base_url": base,
+        "profiles": profiles,
         "entries": entries,
     }
 
@@ -87,7 +85,7 @@ def main(argv: list[str] | None = None) -> int:
     with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(text)
     os.replace(tmp, path)
-    print(f"index built: {path} ({len(index['entries'])} translations)")
+    print(f"index built: {path} ({len(index['profiles'])} profiles, {len(index['entries'])} translations)")
     return 0
 
 
