@@ -6,8 +6,8 @@
   "language": "russian",
   "profile_id": "tdot-ru",
   "team": "TDoT",
-  "version": "0.1.0",
-  "updated_at": "2026-12-18T17:09:09Z",
+  "version": "0.2.0",
+  "updated_at": "2026-12-20T19:27:48Z",
   "authors": [
     "AchLocalizer contributors"
   ],
@@ -19,11 +19,11 @@
   "entries": {
     "WE_ARE_FAMILY": {
       "title": "Мы — семья",
-      "description": "Поговорите со всей своей семьёй."
+      "description": "Поговорить со всеми членами семьи."
     },
     "CURIOUS_BUNNY": {
-      "title": "Любопытный зайчик",
-      "description": "Взаимодействуйте со всеми предметами в доме."
+      "title": "Любопытная зайка",
+      "description": "Провзаимодействуйте со всеми предметами в доме."
     },
     "ACROSS_THE_RENTAL_HOUSE": {
       "title": "Через весь арендованный дом",
@@ -35,19 +35,19 @@
     },
     "SHORT_TERM_RENTAL": {
       "title": "Краткосрочная аренда",
-      "description": "Пройдите всю игру менее чем за 10 минут."
+      "description": "Пройдите игру менее чем за 10 минут."
     },
     "THE_RENTAL_GIRL": {
-      "title": "Девочка напрокат",
-      "description": "Получите все остальные достижения."
+      "title": "Девочка Аренды",
+      "description": "Получите все достижения."
     },
     "WE_ARE_FAMILY_TWICE": {
       "title": "Мы — семья дважды",
-      "description": "Поговорите со всей семьёй дважды."
+      "description": "Поговорите со всеми членами семьи дважды."
     },
     "INCREDIBLE_STYLE": {
-      "title": "Невероятный стиль",
-      "description": "Добавьте что-нибудь в свой гардероб."
+      "title": "Исключительный стиль",
+      "description": "Добавьте что-то в гардероб."
     },
     "BACK_HOME": {
       "title": "Снова дома",

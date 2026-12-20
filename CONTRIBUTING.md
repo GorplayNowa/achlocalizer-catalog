@@ -47,3 +47,43 @@ CI проверит формат и соберёт `index.json` автомати
 
 Указывайте `license` в файле перевода. Отправляя PR, вы подтверждаете, что имеете право
 опубликовать перевод на указанных условиях.
+
+## Порядок загрузки готовых переводов из папки (файлы редактора/GUI)
+
+Если переводы уже сохранены в папке как файлы проектов AchLocalizer (`<appid>_<игра>_<язык>.json`,
+формат `achlocievement-localization`), их нельзя копировать в каталог как есть: в проекте есть
+английские оригиналы и служебные поля. Порядок действий:
+
+1. **Определить профиль команды.** Для переводов TDoT это `profile_id = tdot-ru`, `team = TDoT`.
+   Файлы кладутся в `team`-папку профиля: `catalog/v2/teams/tdot-ru/games/<appid>.json`.
+2. **Сконвертировать каждый проект в файл каталога v2** (оригиналы и пустые строки отбрасываются,
+   остаются только переведённые поля по стабильным ID):
+
+   ```powershell
+   achloc catalog-bundle "путь\<appid>_<игра>_russian.json" `
+       --out catalog/v2 --profile tdot-ru --team "TDoT" `
+       --version 0.2.0 --license CC-BY-NC-SA-4.0 --author "TDoT" `
+       --description "Русские названия и описания достижений."
+   ```
+
+   Если файл уже готового формата `achlocalizer-translation` v2 с `profile_id`/`team`, его можно
+   положить напрямую в `catalog/v2/teams/<profile_id>/games/<appid>.json`. Профиль
+   (`teams/<profile_id>/profile.json`) создаётся автоматически при первом добавлении; у
+   существующего профиля `created_at`, правила и глоссарий не перезаписываются.
+3. **Проверить и пересобрать индекс:**
+
+   ```powershell
+   python tools/validate_catalog.py catalog/v2
+   python tools/build_index.py catalog/v2
+   ```
+
+4. **Закоммитить и открыть PR.** Изменения каталога и `catalog/v2/index.json` — в отдельную ветку
+   от `community`, PR в `community`. CI `Catalog` должен пройти `validate` и проверку актуальности
+   индекса.
+5. **Релиз.** После ревью мейнтейнер переносит `community` в `release` (PR с одобрением CODEOWNERS).
+   CI из `release` подписывает `index.json`, деплоит Pages. Клиенты (плагин/расширение) подхватят
+   обновление после обновления кэша каталога; для немедленной проверки — «Очистить кэш» в
+   расширении/плагине или перезапуск Steam.
+6. **Проверить публикацию:** `https://gorplaynowa.github.io/achlocalizer-catalog/v2/index.json` —
+   у нужной игры должен увеличиться `version`/`updated_at`, а SHA-256 файла совпасть с локальным.
+

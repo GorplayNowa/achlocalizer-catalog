@@ -105,6 +105,10 @@ https://gorplaynowa.github.io/achlocalizer-catalog/v2/index.json
 
 ## Как добавить перевод
 
+Краткий порядок для готовых файлов из папки (проекты GUI `achlocievement-localization`):
+`catalog-bundle` → `validate_catalog.py` → `build_index.py` → PR в `community` → PR в `release`
+(CI подписывает и публикует). Подробная пошаговая инструкция — в [CONTRIBUTING.md](CONTRIBUTING.md#порядок-загрузки-готовых-переводов-из-папки-файлы-редактораgui).
+
 1. В редакторе AchLocalizer сохраните проект и выберите меню **«Каталог» → «Опубликовать в каталог…»**, либо соберите файл перевода через CLI:
 
    ```powershell
